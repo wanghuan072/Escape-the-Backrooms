@@ -80,6 +80,10 @@ export const imageDimensions: Readonly<Record<string, Readonly<{ width: number; 
     "width": 267,
     "height": 458
   },
+  "/images/entities/faceling-current.webp": {
+    "width": 1080,
+    "height": 1080
+  },
   "/images/entities/female-deathmoth-current.webp": {
     "width": 618,
     "height": 322
@@ -96,6 +100,10 @@ export const imageDimensions: Readonly<Record<string, Readonly<{ width: number; 
     "width": 210,
     "height": 499
   },
+  "/images/entities/neighborhood-watch-current.webp": {
+    "width": 320,
+    "height": 808
+  },
   "/images/entities/party-host-current.webp": {
     "width": 1175,
     "height": 667
@@ -103,6 +111,10 @@ export const imageDimensions: Readonly<Record<string, Readonly<{ width: number; 
   "/images/entities/partygoer-current.webp": {
     "width": 210,
     "height": 525
+  },
+  "/images/entities/partypooper-current.webp": {
+    "width": 345,
+    "height": 776
   },
   "/images/entities/scratcher-current.webp": {
     "width": 243,

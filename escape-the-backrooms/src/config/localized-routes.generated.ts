@@ -1202,6 +1202,24 @@ export const localizedRouteMap = {
     "fr": "/fr/entities/party-host",
     "es": "/es/entities/party-host"
   },
+  "/entities/neighborhood-watch": {
+    "en": "/entities/neighborhood-watch",
+    "de": "/de/entities/neighborhood-watch",
+    "fr": "/fr/entities/neighborhood-watch",
+    "es": "/es/entities/neighborhood-watch"
+  },
+  "/entities/faceling": {
+    "en": "/entities/faceling",
+    "de": "/de/entities/faceling",
+    "fr": "/fr/entities/faceling",
+    "es": "/es/entities/faceling"
+  },
+  "/entities/partypooper": {
+    "en": "/entities/partypooper",
+    "de": "/de/entities/partypooper",
+    "fr": "/fr/entities/partypooper",
+    "es": "/es/entities/partypooper"
+  },
   "/backrooms-games/inside-the-backrooms": {
     "en": "/backrooms-games/inside-the-backrooms",
     "de": "/de/backrooms-games/inside-the-backrooms",

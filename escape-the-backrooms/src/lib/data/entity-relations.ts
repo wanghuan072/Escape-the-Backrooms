@@ -111,7 +111,7 @@ const records: Record<string, EntityRecord> = {
       { levelSlug: 'level-0-2-ancient-path-walkthrough', role: 'A roaming Smiler can appear on the Level 0.2 route inside Level 0.1.', avoidance: 'Use the flashlight on its face from range and keep a retreat line open instead of walking into the fog to confirm it.', verifiedFor: 'Current game behavior' },
       { levelSlug: 'escape-the-backrooms-level-55-1-guide', role: 'A roaming Smiler is one of the required photography targets.', avoidance: 'Keep the camera light on its face, take the photograph from range, confirm the objective, and leave the lane.', verifiedFor: 'Current game behavior and objective route' },
     ],
-    relatedEntities: ['bacteria', 'skin-stealer', 'partygoer'],
+    relatedEntities: ['bacteria', 'skin-stealer', 'partygoer', 'faceling'],
     modules: ['behaviorMechanics', 'spawnPoints', 'counterStrategy', 'multiplayerDiff', 'relatedEntities', 'faq'],
     uniqueModuleTitle: 'The same face does not mean the same encounter',
     uniqueModuleSummary: 'A blackout, a forced chase, and a roaming Smiler use different rules. Recognising the encounter type is more useful than memorising one universal counter.',
@@ -155,7 +155,7 @@ const records: Record<string, EntityRecord> = {
       { levelSlug: 'level-5-terror-hotel-Walkthrough', role: 'Male Deathmoths provide the Moth Jelly used at the Hotel food elevator to receive three progression keys.', avoidance: 'They are harmless. Use Bug Spray deliberately, collect every jelly drop, and take it back to the elevator.', verifiedFor: 'Current game behavior and route guide' },
       { levelSlug: 'level-9-suburbs-and-lab-walkthrough', role: 'Small harmless Deathmoths can appear in Level 9 as an optional source of Moth Jelly.', avoidance: 'Spray only if the resource is useful; do not treat them like the giant female variant or interrupt the route to hide from them.', verifiedFor: 'Current game behavior' },
     ],
-    relatedEntities: ['female-deathmoth', 'hound', 'wretch'],
+    relatedEntities: ['female-deathmoth', 'hound', 'wretch', 'neighborhood-watch'],
     modules: ['behaviorMechanics', 'spawnPoints', 'counterStrategy', 'multiplayerDiff', 'relatedEntities', 'faq'],
     uniqueModuleTitle: 'The harmless moth is a progression resource',
     uniqueModuleSummary: 'Male Deathmoths matter because of what they drop. Separating them from the hostile female variant prevents players from wasting time hiding from a harmless group.',
@@ -202,7 +202,7 @@ const records: Record<string, EntityRecord> = {
       { levelSlug: 'escape-the-backrooms-level-fun-plus-guide', role: 'Three Partygoers roam the Party and Arcade sections; the Funhouse adds pressure when the Party Host spots the group or the timer advances.', avoidance: 'Use tables as the reset, avoid close-range checks in the dark arcade, and leave an objective immediately when the patrol enters the room.', verifiedFor: 'Current game behavior and site video route' },
       { levelSlug: 'escape-the-backrooms-level-52-guide', role: 'A static Partygoer encounter is tied to the Partypooper escort. Failing to crouch can trigger the attack and kill the companion first.', avoidance: 'Stay behind the Partypooper, crouch when it crouches, and do not rush past the escort into the trigger area.', verifiedFor: 'Current game behavior and route guide' },
     ],
-    relatedEntities: ['smiler', 'scratcher', 'mr-kitty', 'party-host'],
+    relatedEntities: ['smiler', 'scratcher', 'mr-kitty', 'party-host', 'partypooper'],
     modules: ['behaviorMechanics', 'spawnPoints', 'counterStrategy', 'multiplayerDiff', 'relatedEntities', 'faq'],
     uniqueModuleTitle: 'One visual theme, several rule sets',
     uniqueModuleSummary: 'The table, balloon, escort cue, and forced chase each belong to a different encounter. Carrying the previous room’s tactic into the next room is the common mistake.',
@@ -246,7 +246,7 @@ const records: Record<string, EntityRecord> = {
       { levelSlug: 'level-6-lights-out-walkthrough', role: 'A Wretch inhabits the dark maze. It cannot see there, appears as a red dot on LiDAR, and can be tracked by breathing when close.', avoidance: 'Use short scans, crouch as the dot moves toward the screen center, and pass along the side without sprinting or crowding it.', verifiedFor: 'Current game behavior and route guide' },
       { levelSlug: 'level-9-suburbs-and-lab-walkthrough', role: 'Wretches occupy six houses and the Abandoned Outpost. The house variants can see and open doors; the Outpost Wretch carries the Admin Card and a crowbar.', avoidance: 'Listen for footsteps in houses, close and lock the door after retreating, and use the Outpost locker or vent before collecting the card.', verifiedFor: 'Current game behavior and route guide' },
     ],
-    relatedEntities: ['hound', 'scratcher', 'female-deathmoth'],
+    relatedEntities: ['hound', 'scratcher', 'female-deathmoth', 'neighborhood-watch'],
     modules: ['behaviorMechanics', 'spawnPoints', 'counterStrategy', 'multiplayerDiff', 'relatedEntities', 'faq'],
     uniqueModuleTitle: 'The same Wretch follows different senses',
     uniqueModuleSummary: 'Level 6 rewards silence because the Wretch cannot see there. Level 9 punishes anyone who assumes that rule still applies: those Wretches see and open unlocked doors.',
@@ -373,6 +373,66 @@ const records: Record<string, EntityRecord> = {
     uniqueModuleTitle: 'The alarm is the real attack',
     uniqueModuleSummary: 'A Party Host is dangerous because it changes the room’s population. Checking the ceiling before a key interaction prevents a quiet sector from becoming a Partygoer chase with no table in reach.',
   },
+  'neighborhood-watch': {
+    aliases: ['The Neighborhood Watch', 'Strider'],
+    threatScore: 5,
+    type: ['chaser'],
+    appearance: 'A huge exposed eye carried by four long legs with hand-like feet. It is easy to spot in the open, but the important signal is often its heavy footfall before it rounds into the street.',
+    behaviorSummary: 'Neighborhood Watch follows a repeating Level 9 street patrol and becomes faster than the player when it sees someone. A house, bush line, or other solid break in sight is useful; trying to win a road sprint is not.',
+    behaviorMechanics: 'Treat the streets as crossings between safe decisions, not as an exploration space. Listen before leaving each house, choose the next terminal house, then cross only when the patrol lane is readable. If it acquires the group, the nearest interior route is the reset.',
+    spawnPoints: [
+      { levelSlug: 'level-9-suburbs-and-lab-walkthrough', timing: 'Throughout the terminal-house route', location: 'Level 9 streets and intersections', routeEffect: 'Its repeating patrol turns every road crossing into a timing decision; house interiors are the reset points between terminal checks.' },
+    ],
+    counterStrategy: 'Do not test whether you can outrun it on the street. Break sight with the closest house or solid cover, wait until the footsteps have moved away, and resume from the next chosen terminal rather than wandering back onto the same patrol lane.',
+    multiplayerDiff: 'The player leaving a house first calls the next destination and the patrol direction. Keep the group moving to one house; splitting toward separate terminals can leave one pair caught outside while another pair opens a door for a Wretch.',
+    appearances: [
+      { levelSlug: 'level-9-suburbs-and-lab-walkthrough', role: 'Neighborhood Watch patrols Level 9’s streets while the team moves between terminal houses. Its footsteps and eye-facing lane decide when a road is safe to cross.', avoidance: 'Plan the next house before stepping out, stay out of its frontal sightline, and reset inside a house or behind solid cover instead of running down the road.' , verifiedFor: 'Current game behavior and route guide' },
+    ],
+    relatedEntities: ['wretch', 'male-deathmoth'],
+    modules: ['behaviorMechanics', 'spawnPoints', 'counterStrategy', 'multiplayerDiff', 'relatedEntities', 'faq'],
+    uniqueModuleTitle: 'The street is the timer',
+    uniqueModuleSummary: 'Neighborhood Watch makes Level 9 a sequence of chosen crossings. A terminal is only useful when the team has a house picked for both the approach and the escape.',
+  },
+  faceling: {
+    aliases: ['Stalker Faceling', 'Farmer Faceling'],
+    threatScore: 4,
+    type: ['chaser'],
+    appearance: 'A barefoot human-shaped figure with no facial features. In Level 10 the Stalker appears near the road and wheat, while the Farmer carries a chainsaw around the windmill objective.',
+    behaviorSummary: 'The Stalker advances when players ignore the space behind them; staring it down makes it retreat into the wheat. The Farmer is a separate chase threat whose chainsaw startup and route awareness matter more than trying to inspect the model.',
+    behaviorMechanics: 'Level 10 changes the rule halfway through. On the approach, build short rear checks into forward movement so the Stalker never gets a free closing distance. During windmill work, use the chainsaw audio as a route signal, abandon a bad field line early, and run toward a known road, fence, or windmill rather than deeper into crops.',
+    spawnPoints: [
+      { levelSlug: 'level-10-the-fields-and-arcade-guide', timing: 'On the road approach and during windmill work', location: 'Wheat fields, road edges, and windmill routes', routeEffect: 'The Stalker changes how often players check behind; the Farmer changes which windmill route still has a reversible line.' },
+    ],
+    counterStrategy: 'For the Stalker, turn, hold the look until it gives up the approach, then continue. For the Farmer, use the chainsaw start to gain distance and move toward a landmarked route; do not cut blindly through wheat hoping the field opens first.',
+    multiplayerDiff: 'Assign one player to call rear checks while the group crosses the first field. At the windmills, one player works the objective only when another has the exit line in view; everyone should call a named landmark, not merely say that the Farmer is nearby.',
+    appearances: [
+      { levelSlug: 'level-10-the-fields-and-arcade-guide', role: 'Level 10 uses a Stalker Faceling on the early road and a chainsaw-carrying Farmer Faceling around the windmill work, so the same field asks for two different habits.', avoidance: 'Turn back regularly to dismiss the Stalker; when the Farmer starts up, leave by a known road or windmill landmark instead of sprinting deeper into the wheat.' , verifiedFor: 'Current game behavior and route guide' },
+    ],
+    relatedEntities: ['skin-stealer', 'smiler'],
+    modules: ['behaviorMechanics', 'spawnPoints', 'counterStrategy', 'multiplayerDiff', 'relatedEntities', 'faq'],
+    uniqueModuleTitle: 'One field, two awareness tests',
+    uniqueModuleSummary: 'The Stalker tests whether you check behind you; the Farmer tests whether you still know where you are when the chase begins. Conflating them creates the usual Level 10 panic run.',
+  },
+  partypooper: {
+    aliases: ['Companion guide'],
+    threatScore: 1,
+    type: ['interactive'],
+    appearance: 'A black-clothed humanoid in a blue sad-face mask, carrying a green glowstick. It is the one friendly moving guide in the School Halls, not another Partygoer in disguise.',
+    behaviorSummary: 'Once approached in Level 52, the Partypooper leads the group to the exit. Its crouches are danger markers: the team must mirror the movement and stay low until it has fully resumed its own walk.',
+    behaviorMechanics: 'This is an escort rhythm, not a speed test. Keep the guide in view, match its posture where it stops, and let it set the pace through dangerous hallways. A player who uncrouches early or runs ahead can alert Partygoers and turn the guide’s safe line into a failed escort.',
+    spawnPoints: [
+      { levelSlug: 'escape-the-backrooms-level-52-guide', timing: 'After the first School Halls corridor', location: 'The meeting room and escort route to the exit stairs', routeEffect: 'Its movement supplies the safe timing; losing the guide or triggering Partygoers removes the clearest route through the school.' },
+    ],
+    counterStrategy: 'Stay behind the Partypooper, copy its crouch and walking pace, and use the point where it fully stands again—not just the instant it moves—as the cue to resume. If the escort breaks, regroup at the last clear landmark rather than sending players down separate halls looking for it.',
+    multiplayerDiff: 'The slowest teammate sets the escort pace. Everyone calls “down” before crouching and waits for a full “up” from the guide before moving. Do not let one player run to the next corner; the whole group shares the alert result.',
+    appearances: [
+      { levelSlug: 'escape-the-backrooms-level-52-guide', role: 'The Partypooper guides the Level 52 School Halls route and signals Partygoer danger by crouching. The team must mirror its movement to retain the safe path.', avoidance: 'Stay behind it, crouch where it crouches, stand only after it has fully resumed, and regroup at the last named hall if someone loses the escort.' , verifiedFor: 'Current game behavior and route guide' },
+    ],
+    relatedEntities: ['partygoer'],
+    modules: ['behaviorMechanics', 'spawnPoints', 'counterStrategy', 'multiplayerDiff', 'relatedEntities', 'faq'],
+    uniqueModuleTitle: 'The guide’s posture is the route map',
+    uniqueModuleSummary: 'Level 52 becomes reliable when the team treats each crouch as a shared timing signal. Following the guide is safer than trying to outrun the party patrol through unfamiliar halls.',
+  },
 }
 
 type AppearanceCopy = Pick<EntityLevelAppearance, 'role' | 'avoidance'>
@@ -432,6 +492,15 @@ const localizedAppearanceCopy: Record<Exclude<Locale, 'en'>, Record<string, Reco
     'party-host': {
       'escape-the-backrooms-level-fun-plus-guide': { role: 'Party Hosts hängen über der Fun+-Route und können Partygoers in einen gerade noch ruhigen Sektor rufen.', avoidance: 'Prüft vor dem Betreten die Decke, werft bei freier Linie ein Feuerwerk oder bleibt unter der Sichtlinie und verlasst den Bereich zügig.' },
     },
+    'neighborhood-watch': {
+      'level-9-suburbs-and-lab-walkthrough': { role: 'Neighborhood Watch patrouilliert die Straßen von Level 9 zwischen den Terminalhäusern; schwere Schritte verraten oft früher als das Auge, wann eine Kreuzung kippt.', avoidance: 'Bestimmt das nächste Haus vor dem Verlassen, bleibt aus der Frontsicht und rettet euch hinter eine Hauswand statt die Straße hinunterzusprinten.' },
+    },
+    faceling: {
+      'level-10-the-fields-and-arcade-guide': { role: 'Der Stalker-Faceling auf der ersten Feldroute und der Farmer mit Kettensäge an den Windmühlen verlangen zwei verschiedene Reaktionen.', avoidance: 'Dreht euch regelmäßig zum Stalker um; beim Motorsägen-Geräusch geht ihr über Straße, Zaun oder Windmühle zurück, nicht tiefer ins Korn.' },
+    },
+    partypooper: {
+      'escape-the-backrooms-level-52-guide': { role: 'Der Partypooper führt durch die School Halls und gibt die sichere Haltung vor, während ein Partygoer den Weg überwacht.', avoidance: 'Bleibt hinter ihm, geht mit ihm in die Hocke und steht erst wieder auf, wenn er die Bewegung vollständig beendet hat.' },
+    },
   },
   fr: {
     smiler: {
@@ -487,6 +556,15 @@ const localizedAppearanceCopy: Record<Exclude<Locale, 'en'>, Record<string, Reco
     'party-host': {
       'escape-the-backrooms-level-fun-plus-guide': { role: 'Les Party Hosts surplombent la route de Fun+ et peuvent appeler les Partygoers dans un secteur pourtant calme.', avoidance: 'Vérifiez le plafond, lancez un feu d’artifice si la ligne est dégagée ou restez sous son champ de vision et quittez vite le secteur.' },
     },
+    'neighborhood-watch': {
+      'level-9-suburbs-and-lab-walkthrough': { role: 'Neighborhood Watch patrouille les rues du niveau 9 entre les maisons à terminaux ; ses pas lourds avertissent souvent avant que l’œil ne débouche au carrefour.', avoidance: 'Choisissez la prochaine maison avant de sortir, évitez sa ligne de vue frontale et cassez la vue derrière un mur plutôt que de courir dans la rue.' },
+    },
+    faceling: {
+      'level-10-the-fields-and-arcade-guide': { role: 'Le Faceling Stalker du premier champ et le Farmer à la tronçonneuse près des moulins demandent deux réflexes différents.', avoidance: 'Retournez-vous régulièrement pour repousser le Stalker ; au bruit de tronçonneuse, rejoignez une route, une clôture ou un moulin connu au lieu de fuir dans les blés.' },
+    },
+    partypooper: {
+      'escape-the-backrooms-level-52-guide': { role: 'Le Partypooper guide le groupe dans les School Halls et donne le rythme sûr pendant qu’un Partygoer surveille le passage.', avoidance: 'Restez derrière lui, accroupissez-vous avec lui et ne vous relevez qu’une fois son mouvement entièrement terminé.' },
+    },
   },
   es: {
     smiler: {
@@ -541,6 +619,15 @@ const localizedAppearanceCopy: Record<Exclude<Locale, 'en'>, Record<string, Reco
     },
     'party-host': {
       'escape-the-backrooms-level-fun-plus-guide': { role: 'Los Party Hosts vigilan la ruta de Fun+ desde arriba y pueden llamar a los Partygoers a un sector que parecía tranquilo.', avoidance: 'Revisad el techo, lanzad un fuego artificial si la línea está despejada o mantened el perfil bajo y salid del sector con rapidez.' },
+    },
+    'neighborhood-watch': {
+      'level-9-suburbs-and-lab-walkthrough': { role: 'Neighborhood Watch patrulla las calles del Nivel 9 entre las casas con terminal; sus pisadas pesadas suelen avisar antes de que el ojo llegue al cruce.', avoidance: 'Elegid la siguiente casa antes de salir, evitad su línea de visión frontal y romped la vista tras una pared en lugar de correr por la calle.' },
+    },
+    faceling: {
+      'level-10-the-fields-and-arcade-guide': { role: 'El Faceling Stalker del primer campo y el Farmer con motosierra cerca de los molinos exigen dos reflejos distintos.', avoidance: 'Daos la vuelta con regularidad para alejar al Stalker; al oír la motosierra, volved a una carretera, valla o molino conocido en vez de perderos en el trigo.' },
+    },
+    partypooper: {
+      'escape-the-backrooms-level-52-guide': { role: 'Partypooper guía al grupo por los School Halls y marca el ritmo seguro mientras un Partygoer vigila el paso.', avoidance: 'Quedaos detrás, agachaos cuando él se agache y no os levantéis hasta que termine por completo el movimiento.' },
     },
   },
 }

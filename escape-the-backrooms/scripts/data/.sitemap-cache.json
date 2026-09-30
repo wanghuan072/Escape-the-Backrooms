@@ -192,260 +192,308 @@
     "lastmod": "2026-09-08"
   },
   "https://escapethebackrooms.org/entities/wanderer": {
-    "hash": "16f8d26cc421492b",
+    "hash": "f390e0b512f7eea5",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/entities/bacteria": {
-    "hash": "221893a652e4d65e",
+    "hash": "f6ffdd4739ad0cd2",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/entities/skin-stealer": {
-    "hash": "ec3cde13920cbd9a",
+    "hash": "85c7cb458385a963",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/entities/smiler": {
-    "hash": "b27a0112ba54670e",
+    "hash": "6777096195143dd2",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/entities/hound": {
-    "hash": "efd06d729da7402f",
+    "hash": "e786b55d11dd5d78",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/entities/male-deathmoth": {
-    "hash": "481cd1a9c9bb9c06",
+    "hash": "3329b3b763b1cdde",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/entities/female-deathmoth": {
-    "hash": "dc66e886abb19cb2",
+    "hash": "1e9fd0b822bc6749",
     "lastmod": "2026-09-08"
   },
   "https://escapethebackrooms.org/entities/partygoer": {
-    "hash": "7a91302bcddb7571",
+    "hash": "371183457d5c3f8d",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/entities/scratcher": {
-    "hash": "e485b2d4ed0011df",
+    "hash": "bb4b685c16819b2e",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/entities/wretch": {
-    "hash": "acced76b682b6a4e",
+    "hash": "0d53042cf3977cf9",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/entities/mr-kitty": {
-    "hash": "3df1b43fe2bad1a0",
+    "hash": "5d7f7f037b1c9ff6",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/entities/clump": {
-    "hash": "8e6add8529712de0",
+    "hash": "c323f98c2c0e3964",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/entities/animation": {
-    "hash": "2f074f143a7c54a2",
+    "hash": "c2e3e2cd50a5dd85",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/entities/aranea-membri": {
-    "hash": "d0b548a4cec36d21",
+    "hash": "1b19b7c8f3fc980a",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/entities/window": {
-    "hash": "07438a6cee03cd58",
+    "hash": "7434401f3b79438d",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/entities/party-host": {
-    "hash": "3a3c034384f47e11",
+    "hash": "5fea152cda5889b8",
     "lastmod": "2026-09-14"
   },
+  "https://escapethebackrooms.org/entities/neighborhood-watch": {
+    "hash": "9da0c688c91b7547",
+    "lastmod": "2026-09-30"
+  },
+  "https://escapethebackrooms.org/entities/faceling": {
+    "hash": "1ae9120d86b24b5f",
+    "lastmod": "2026-09-30"
+  },
+  "https://escapethebackrooms.org/entities/partypooper": {
+    "hash": "ded9321d776c9e09",
+    "lastmod": "2026-09-30"
+  },
   "https://escapethebackrooms.org/de/entities/wanderer": {
-    "hash": "734bda55b69b6a12",
+    "hash": "e39c1c9478bf41ee",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/de/entities/bacteria": {
-    "hash": "8d2e887dce34af62",
+    "hash": "8b07738746f6c551",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/de/entities/skin-stealer": {
-    "hash": "285b0faaead036b1",
+    "hash": "614f4e274164a3b5",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/de/entities/smiler": {
-    "hash": "13342791e8e37cb5",
+    "hash": "1062c7a02f511c9a",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/de/entities/hound": {
-    "hash": "166bb8485b5656f3",
+    "hash": "2fae35ecc896563c",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/de/entities/male-deathmoth": {
-    "hash": "a9ddc6b92d123c5a",
+    "hash": "b8dd27e3757270be",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/de/entities/female-deathmoth": {
-    "hash": "331a32677d867907",
+    "hash": "0d06c57f4b0b3918",
     "lastmod": "2026-09-08"
   },
   "https://escapethebackrooms.org/de/entities/partygoer": {
-    "hash": "be59d24b226791c9",
+    "hash": "a468ccc389ce1559",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/de/entities/scratcher": {
-    "hash": "317294b91df170f5",
+    "hash": "ec7719e5f5f1566b",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/de/entities/wretch": {
-    "hash": "a6e49e33fa6efd6e",
+    "hash": "bc98ca4e075223db",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/de/entities/mr-kitty": {
-    "hash": "5441f4428372bd70",
+    "hash": "f8e400d6d6746b72",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/de/entities/clump": {
-    "hash": "7cc8a2e33065f157",
+    "hash": "e79deffafa51de6b",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/de/entities/animation": {
-    "hash": "1e18ea72cc0b51d0",
+    "hash": "ed91cc47e5a7aa66",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/de/entities/aranea-membri": {
-    "hash": "01bd85e196289669",
+    "hash": "e13e9e36f3468be1",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/de/entities/window": {
-    "hash": "16eead5cadb070d6",
+    "hash": "8a55277c558cfde6",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/de/entities/party-host": {
-    "hash": "851462bafa806178",
+    "hash": "0bf363248aff3344",
     "lastmod": "2026-09-14"
   },
+  "https://escapethebackrooms.org/de/entities/neighborhood-watch": {
+    "hash": "6c8b5d2bf3b284c1",
+    "lastmod": "2026-09-30"
+  },
+  "https://escapethebackrooms.org/de/entities/faceling": {
+    "hash": "b1704dbac7965f90",
+    "lastmod": "2026-09-30"
+  },
+  "https://escapethebackrooms.org/de/entities/partypooper": {
+    "hash": "c63bd6f1133cb1cb",
+    "lastmod": "2026-09-30"
+  },
   "https://escapethebackrooms.org/fr/entities/wanderer": {
-    "hash": "692d030501a62b4a",
+    "hash": "ef7c281b40f2fad9",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/fr/entities/bacteria": {
-    "hash": "525a125360ac7a5f",
+    "hash": "0f26b10cf1619b25",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/fr/entities/skin-stealer": {
-    "hash": "df81f7e21f44ae78",
+    "hash": "be9a2da46205005f",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/fr/entities/smiler": {
-    "hash": "86de638ccc4cd719",
+    "hash": "0f5fa0457b05dfc5",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/fr/entities/hound": {
-    "hash": "9807a051cf32a24e",
+    "hash": "ba74017a5f260a77",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/fr/entities/male-deathmoth": {
-    "hash": "5dceb64623408022",
+    "hash": "ec1e67930b2b04fd",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/fr/entities/female-deathmoth": {
-    "hash": "856e0a4e81fffbde",
+    "hash": "7fa5d441f447e916",
     "lastmod": "2026-09-08"
   },
   "https://escapethebackrooms.org/fr/entities/partygoer": {
-    "hash": "c42bbda274d824bd",
+    "hash": "221a1942078f6217",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/fr/entities/scratcher": {
-    "hash": "22a563b1fd1d2e4f",
+    "hash": "48166737c1510d14",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/fr/entities/wretch": {
-    "hash": "b9ed5f896f025c2a",
+    "hash": "b472aad082a18646",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/fr/entities/mr-kitty": {
-    "hash": "80f4bee2424c033d",
+    "hash": "e72f228d4bd92f9f",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/fr/entities/clump": {
-    "hash": "c019ab06e5a58588",
+    "hash": "c3815bf2873986e4",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/fr/entities/animation": {
-    "hash": "f18c2855235db056",
+    "hash": "57359af6d2191bc1",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/fr/entities/aranea-membri": {
-    "hash": "0289012e0cf4b2ad",
+    "hash": "ee8fe21ebc695396",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/fr/entities/window": {
-    "hash": "27f86bf64d1bdf3f",
+    "hash": "9923ded566a0be37",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/fr/entities/party-host": {
-    "hash": "367a748b11f8372b",
+    "hash": "5486d66b26de7b3f",
     "lastmod": "2026-09-14"
   },
+  "https://escapethebackrooms.org/fr/entities/neighborhood-watch": {
+    "hash": "514adba8762da754",
+    "lastmod": "2026-09-30"
+  },
+  "https://escapethebackrooms.org/fr/entities/faceling": {
+    "hash": "c8ce361f66916136",
+    "lastmod": "2026-09-30"
+  },
+  "https://escapethebackrooms.org/fr/entities/partypooper": {
+    "hash": "1824a56d1efe4d2d",
+    "lastmod": "2026-09-30"
+  },
   "https://escapethebackrooms.org/es/entities/wanderer": {
-    "hash": "bcb9c0933f8e06dd",
+    "hash": "35a6d872f17a871a",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/es/entities/bacteria": {
-    "hash": "0d0f95f44c223263",
+    "hash": "15b092b26fdf4859",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/es/entities/skin-stealer": {
-    "hash": "f2b947cc26d7836d",
+    "hash": "132cf5ecc4316e12",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/es/entities/smiler": {
-    "hash": "41ed6487ef2d34f2",
+    "hash": "f861187d809d13a3",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/es/entities/hound": {
-    "hash": "d8edf27e3c0ad2ab",
+    "hash": "3a93bd52844289fb",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/es/entities/male-deathmoth": {
-    "hash": "5c8a323068f495bf",
+    "hash": "a8a664334616cc8b",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/es/entities/female-deathmoth": {
-    "hash": "148a7a4002caab41",
+    "hash": "9ec5d4287e2ce623",
     "lastmod": "2026-09-08"
   },
   "https://escapethebackrooms.org/es/entities/partygoer": {
-    "hash": "8e9ad2fefeb6e7c4",
+    "hash": "a1917ee73f0a48b5",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/es/entities/scratcher": {
-    "hash": "f190dd0dce0157bd",
+    "hash": "fecff83f194a4a8a",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/es/entities/wretch": {
-    "hash": "1ca01a19f96a0ca7",
+    "hash": "68d6c762a615c442",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/es/entities/mr-kitty": {
-    "hash": "58a6bd623d7a1640",
+    "hash": "40cb5f380da9d399",
     "lastmod": "2026-09-07"
   },
   "https://escapethebackrooms.org/es/entities/clump": {
-    "hash": "c785cd33a7da1992",
+    "hash": "40fe330a0a1b1ca7",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/es/entities/animation": {
-    "hash": "bf16f1c98e5c3ae5",
+    "hash": "6e858797a3e73da6",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/es/entities/aranea-membri": {
-    "hash": "536bb785963e1a20",
+    "hash": "ae4d5c0c9f7edfe9",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/es/entities/window": {
-    "hash": "8fd148e0f992f0e7",
+    "hash": "cb292461dea89905",
     "lastmod": "2026-09-14"
   },
   "https://escapethebackrooms.org/es/entities/party-host": {
-    "hash": "4e4f27ba55d95db6",
+    "hash": "a530b0eed9b3f308",
     "lastmod": "2026-09-14"
+  },
+  "https://escapethebackrooms.org/es/entities/neighborhood-watch": {
+    "hash": "0361f6c4a16cd195",
+    "lastmod": "2026-09-30"
+  },
+  "https://escapethebackrooms.org/es/entities/faceling": {
+    "hash": "0945c0c8f6bcbb68",
+    "lastmod": "2026-09-30"
+  },
+  "https://escapethebackrooms.org/es/entities/partypooper": {
+    "hash": "bb90d6fc20e6c5a0",
+    "lastmod": "2026-09-30"
   },
   "https://escapethebackrooms.org/backrooms-games/inside-the-backrooms": {
     "hash": "f059893df1028eef",

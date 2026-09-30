@@ -16,6 +16,9 @@ export const entityPageUpdatedAt = Object.freeze({
   'aranea-membri': '2026-09-14',
   window: '2026-09-14',
   'party-host': '2026-09-14',
+  'neighborhood-watch': '2026-09-30',
+  faceling: '2026-09-30',
+  partypooper: '2026-09-30',
 })
 
 export function getEntityPageUpdatedAt(addressBar) {

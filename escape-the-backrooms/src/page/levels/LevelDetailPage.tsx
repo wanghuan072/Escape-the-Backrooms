@@ -88,8 +88,6 @@ export default function LevelDetailPage({ locale, level }: { locale: Locale; lev
 }
 
 function addLevelEntityContext(locale: Locale, levelId: string | number, html: string) {
-  if (String(levelId) !== '11') return html
-
   const bacteriaHref = localizedPath('/entities/bacteria', locale)
   const lobbyHref = localizedPath('/levels/level-0-the-lobby-Walkthrough', locale)
   const replacements: Record<Locale, readonly [string, string]> = {
@@ -99,7 +97,31 @@ function addLevelEntityContext(locale: Locale, levelId: string | number, html: s
     es: ['no la Bacteria móvil del nivel 0', `no la <a href="${bacteriaHref}">Bacteria</a> móvil del <a href="${lobbyHref}">nivel 0</a>`],
   }
   const [from, to] = replacements[locale]
-  return html.replace(from, to)
+  const withBacteriaLink = String(levelId) === '11' ? html.replace(from, to) : html
+
+  const entityHref = (slug: string) => localizedPath(`/entities/${slug}`, locale)
+  const contextualNotes: Partial<Record<string, Record<Locale, string>>> = {
+    '19': {
+      en: `<p>On the street sections, <a href="${entityHref('neighborhood-watch')}">Neighborhood Watch</a> is the reason to choose the next house before opening the door. Its patrol and the <a href="${entityHref('wretch')}">Wretch</a> houses create two different problems: break the street sightline first, then enter with an interior exit in mind.</p>`,
+      de: `<p>Auf den Straßenabschnitten ist <a href="${entityHref('neighborhood-watch')}">Neighborhood Watch</a> der Grund, das nächste Haus vor dem Öffnen der Tür festzulegen. Seine Patrouille und die <a href="${entityHref('wretch')}">Wretch</a>-Häuser sind zwei verschiedene Probleme: Brecht zuerst die Straßensicht, dann geht mit einem Innenraum-Ausweg hinein.</p>`,
+      fr: `<p>Dans les rues, <a href="${entityHref('neighborhood-watch')}">Neighborhood Watch</a> oblige à choisir la prochaine maison avant d’ouvrir la porte. Sa patrouille et les maisons à <a href="${entityHref('wretch')}">Wretch</a> sont deux problèmes distincts : cassez d’abord la ligne de vue dans la rue, puis entrez avec une sortie intérieure en tête.</p>`,
+      es: `<p>En las calles, <a href="${entityHref('neighborhood-watch')}">Neighborhood Watch</a> obliga a elegir la siguiente casa antes de abrir la puerta. Su patrulla y las casas con <a href="${entityHref('wretch')}">Wretch</a> son problemas distintos: romped primero la visión de la calle y luego entrad con una salida interior pensada.</p>`,
+    },
+    '20': {
+      en: `<p>Level 10 uses two <a href="${entityHref('faceling')}">Faceling</a> behaviors that should not be mixed: turn back to push off the Stalker, then use roads, fences, and windmills as escape landmarks when the Farmer’s chainsaw starts.</p>`,
+      de: `<p>Level 10 nutzt zwei <a href="${entityHref('faceling')}">Faceling</a>-Verhalten, die nicht vermischt werden sollten: Dreht euch zum Stalker um und nutzt Straße, Zaun und Windmühle als Fluchtmarken, sobald die Kettensäge des Farmers startet.</p>`,
+      fr: `<p>Le niveau 10 emploie deux comportements de <a href="${entityHref('faceling')}">Faceling</a> qu’il ne faut pas confondre : regardez le Stalker, puis utilisez routes, clôtures et moulins comme repères de fuite quand la tronçonneuse du Farmer démarre.</p>`,
+      es: `<p>El Nivel 10 usa dos comportamientos de <a href="${entityHref('faceling')}">Faceling</a> que no conviene mezclar: mirad atrás para alejar al Stalker y usad carreteras, vallas y molinos como referencias de salida cuando arranque la motosierra del Farmer.</p>`,
+    },
+    '27': {
+      en: `<p>The friendly <a href="${entityHref('partypooper')}">Partypooper</a> is the timing reference for this corridor. Stay behind it and copy the full crouch-and-stand cycle; moving ahead turns the nearby <a href="${entityHref('partygoer')}">Partygoer</a> window into a guess.</p>`,
+      de: `<p>Der freundliche <a href="${entityHref('partypooper')}">Partypooper</a> ist der Timing-Hinweis für diesen Flur. Bleibt hinter ihm und spiegelt den vollständigen Hock-und-Steh-Ablauf; wer vorläuft, macht das Fenster beim nahen <a href="${entityHref('partygoer')}">Partygoer</a> zum Ratespiel.</p>`,
+      fr: `<p>Le <a href="${entityHref('partypooper')}">Partypooper</a> amical sert de repère de timing dans ce couloir. Restez derrière lui et copiez tout le cycle accroupi-debout ; le dépasser transforme la fenêtre du <a href="${entityHref('partygoer')}">Partygoer</a> proche en devinette.</p>`,
+      es: `<p>El <a href="${entityHref('partypooper')}">Partypooper</a> amistoso marca el ritmo de este pasillo. Quedaos detrás y copiad todo el ciclo de agacharse y levantarse; adelantarlo convierte la ventana del <a href="${entityHref('partygoer')}">Partygoer</a> cercano en una adivinanza.</p>`,
+    },
+  }
+  const note = contextualNotes[String(levelId)]?.[locale]
+  return note ? withBacteriaLink.replace(/<\/p>/, `</p>${note}`) : withBacteriaLink
 }
 
 function LevelEntities({ locale, entries }: { locale: Locale; entries: ReturnType<typeof getEntitiesForLevel> }) {
