@@ -49,6 +49,13 @@ export function RootDocument({ locale, children }: { locale: Locale; children: R
         <link rel="icon" type="image/x-icon" sizes="32x32" href="https://escapethebackrooms.org/favicon.ico" />
         <link rel="shortcut icon" type="image/x-icon" href="https://escapethebackrooms.org/favicon.ico" />
         <Script
+          id="adsense-loader"
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1042701865163735"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
+        <Script
           id="delayed-third-party-scripts"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{ __html: delayedThirdPartyScripts }}
