@@ -1,4 +1,6 @@
+import { updateGuides } from './afterparty.js'
 import { level011, level421 } from './fr-new-levels.js'
+const [afterparty, winter, furniture] = updateGuides('fr')
 
 export default [
   {
@@ -1076,6 +1078,7 @@ export default [
                 </ul>
               `
   },
+  afterparty,
   {
     "id": 11,
     "title": "Escape the Backrooms : Niveau 37",
@@ -1282,7 +1285,7 @@ export default [
       }
     ],
     "seo": {
-      "title": "Guide mis à jour de la bibliothèque The End - Glitchs et astuces Escape the Backrooms",
+      "title": "Escape the Backrooms · The End – Cassettes et bibliothèque",
       "description": "Analyse de la mise à jour du niveau The End. Explication du bug du 'Monstre Aveugle', comment exploiter les tables pour figer l'IA, la nouvelle interface de collecte des cassettes et la menace persistante à la fin.",
       "keywords": "The End, Din Library, Escape the Backrooms Update, Entity Bug, Table Glitch, 48 Tapes, Fire Alarm"
     },
@@ -2653,6 +2656,7 @@ export default [
       </section>
     `
   },
+  winter, furniture,
   {
     "id": 27,
     "title": "Escape the Backrooms Level 52 Guide : School Halls & Bounty Hunter Path",

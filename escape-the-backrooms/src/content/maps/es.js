@@ -15,7 +15,7 @@ export default [
     ],
     "isHome": true,
     "seo": {
-      "title": "Escape the Backrooms Nivel 0 Mapa Guía completa",
+      "title": "Escape the Backrooms · Mapa del nivel 0 – Escalera y salidas",
       "description": "Guía de Escape the Backrooms: Mapa de navegación completo para el nivel 0 con todos los puntos de aparición, ubicaciones clave y rutas de salida",
       "keywords": "Nivel 0, mapa, puntos de aparición, escalera, llave, puerta, trampas, ventilación, salida, Nivel 1, Nivel 0.11, The Hub, Bacterias, Tutorial"
     },
@@ -89,7 +89,7 @@ export default [
     ],
     "isHome": true,
     "seo": {
-      "title": "Escape the Backrooms Nivel 1 Piso 1 Mapa Guía",
+      "title": "Escape the Backrooms · Mapa del nivel 1, piso 1 – Colores de coches",
       "description": "Guía de Escape the Backrooms: Mapa detallado del Nivel 1 Piso 1 que muestra ubicaciones clave y rutas de escape con ruta, objetivos y consejos prácticos.",
       "keywords": "Nivel 1, Piso 1, Zona Habitable, mapa, Sala de Coches, código de color, ascensor, coches de colores, entrada, Tutorial"
     },
@@ -127,7 +127,7 @@ export default [
     ],
     "isHome": true,
     "seo": {
-      "title": "Escape the Backrooms Nivel 1 Piso 3 Mapa Guía",
+      "title": "Escape the Backrooms · Mapa del nivel 1, piso 3 – Ascensores",
       "description": "Guía de Escape the Backrooms: Mapa detallado del Nivel 1 Piso 3 que muestra ubicaciones clave y rutas de escape con ruta, objetivos y consejos prácticos.",
       "keywords": "Nivel 1, Piso 3, Zona Habitable, mapa, salidas de ascensor, salida del primer piso, salida del segundo piso, salida del tercer piso, rampa descendente, entrada en la oscuridad, aparición, recorrido"
     },
@@ -175,7 +175,7 @@ export default [
     ],
     "isHome": false,
     "seo": {
-      "title": "Escape the Backrooms Nivel 2 Pipe Dreams Mapa Guía",
+      "title": "Escape the Backrooms · Mapa del nivel 2 – Cruces",
       "description": "Guía de Escape the Backrooms: Mapa de navegación completo para el nivel 2 que muestra todas las rutas y ubicaciones clave con ruta, objetivos y consejos.",
       "keywords": "Nivel 2, Pipe Dreams, mapa, entrada de nivel 3, estación eléctrica, entrada de nivel divertido, túnel de mantenimiento, peligro de vapor, navegación, recorrido"
     },
@@ -209,7 +209,7 @@ export default [
     ],
     "isHome": false,
     "seo": {
-      "title": "Escape the Backrooms Nivel 37 Poolrooms Mapa Guía",
+      "title": "Escape the Backrooms · Mapa del nivel 37 – Baldosas oscuras",
       "description": "Guía de Escape the Backrooms: Mapa de navegación completo para el nivel 37 Las Poolrooms que muestra habitaciones con azulejos oscuros, puntos de aparición.",
       "keywords": "Nivel 37, Las salas de billar, mapa, Habitaciones con azulejos oscuros, Plaga de hidrolitis, puntos de aparición, ¡Nivel!, La puerta central, Zona de agua caliente, restauración de la cordura, Tutorial"
     },
@@ -284,7 +284,7 @@ export default [
     ],
     "isHome": false,
     "seo": {
-      "title": "Escape the Backrooms Nivel 3 Estación Mapa Guía",
+      "title": "Escape the Backrooms · Mapa del nivel 3 – Interruptores y Hounds",
       "description": "Guía de Escape the Backrooms: Mapa de navegación completo para la estación eléctrica de nivel 3 que muestra las ubicaciones de los interruptores, las zonas.",
       "keywords": "Nivel 3, estación eléctrica, mapa, disyuntores, subestación este, subestación oeste, generador, sabueso, caja de fusibles, tridireccional, cables de colores, charco eléctrico, tutorial"
     },
@@ -509,7 +509,7 @@ export default [
     ],
     "isHome": false,
     "seo": {
-      "title": "Escape the Backrooms Nivel 4 Oficina Mapa Guía",
+      "title": "Escape the Backrooms · Mapa del nivel 4 – Máquinas y cámaras",
       "description": "Guía de Escape the Backrooms: Mapa de navegación completo para la oficina abandonada de nivel 4 que muestra rompecabezas de máquinas expendedoras, cámaras.",
       "keywords": "Nivel 4, oficina abandonada, mapa, máquina expendedora, circuito cerrado de televisión, cámara de seguridad, entidad Windows, rompecabezas de contar, palanca, tutorial"
     },
@@ -584,7 +584,7 @@ export default [
     ],
     "isHome": false,
     "seo": {
-      "title": "Escape the Backrooms Nivel 9 Suburbs Mapa Guía",
+      "title": "Escape the Backrooms · Mapa del nivel 9 – Casas y terminales",
       "description": "Guía de Escape the Backrooms: Mapa de navegación completo para el nivel 9, Los suburbios, que muestra casas seguras, casas inseguras, computadoras y.",
       "keywords": "Nivel 9, Los suburbios, mapa, Casas seguras, Casas inseguras, computadoras, Miserable, Tarjeta de administrador, Puesto avanzado abandonado, Nivel 10, The Hub, Tutorial"
     },

@@ -12,7 +12,7 @@ export function HomeLatestUpdate({ locale }: { locale: Locale }) {
         <div className="hero-update-image">
           <span className="hero-latest-marker">{translate(locale, 'levelsPage.latestBadge')}</span>
           <IntrinsicImage
-            src="/images/home/level-421-site-update.webp"
+            src="/images/levels/afterparty-arcade-room.webp"
             alt={translate(locale, 'homePage.hero.latestImageAlt')}
             className="hero-update-img"
             priority

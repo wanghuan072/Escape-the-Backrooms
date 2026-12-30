@@ -12,7 +12,7 @@ export default [
       tags: ['Navigation', 'Spawn Points', 'Keys'],
       isHome: true,
       seo: {
-        title: 'Level 0 Map Walkthrough: Spawn Points, Ladder & Exit Routes - Escape the Backrooms',
+        title: 'Escape the Backrooms · Level 0 Map – Ladder and exits',
         description: 'Complete map guide for Level 0. Find all spawn points, locate the ladder to get the key, unlock the door, navigate pitfalls, and find exits to Level 1, Level 0.11, and The Hub.',
         keywords: 'Level 0, map, spawn points, ladder, key, door, pitfalls, vent, exit, Level 1, Level 0.11, The Hub, Bacteria, Walkthrough',
       },
@@ -116,7 +116,7 @@ export default [
       tags: ['Keys', 'Wardrobes', 'Section II'],
       isHome: true,
       seo: {
-        title: 'Level 1 Floor 1 Map Walkthrough: Car Room & Color Code Elevator - Escape the Backrooms',
+        title: 'Escape the Backrooms · Level 1 Floor 1 Map – Car colours',
         description: 'Complete map guide for Level 1 Floor 1 (The Habitable Zone). Find the Car Room with colored cars, enter the color code in the elevator, and navigate to other floors.',
         keywords: 'Level 1, Floor 1, The Habitable Zone, map, Car Room, color code, elevator, colored cars, entrance, Walkthrough',
       },
@@ -176,7 +176,7 @@ export default [
       tags: ['Keys', 'Keyholes'],
       isHome: true,
       seo: {
-        title: 'Level 1 Floor 3 Map Walkthrough: Elevator Exits & Navigation - Escape the Backrooms',
+        title: 'Escape the Backrooms · Level 1 Floor 3 Map – Lift exits',
         description: 'Complete map guide for Level 1 Floor 3 (The Habitable Zone). Navigate elevator exits for different floors, use downward ramp, and find the darkness entrance spawn point.',
         keywords: 'Level 1, Floor 3, The Habitable Zone, map, elevator exits, first floor exit, second floor exit, third floor exit, downward ramp, darkness entrance, spawn, Walkthrough',
       },
@@ -243,7 +243,7 @@ export default [
       tags: ['Navigation', 'Pipe Dreams'],
       isHome: false,
       seo: {
-        title: 'Level 2 Pipe Dreams Map Walkthrough: Level 3 & Level Fun Entrances - Escape the Backrooms',
+        title: 'Escape the Backrooms · Level 2 Map – Pipe Dreams junctions',
         description: 'Complete map guide for Level 2 Pipe Dreams. Navigate the maintenance tunnel, find the Level 3 Entrance (Electrical Station) and Level Fun Entrance, and avoid steam hazards.',
         keywords: 'Level 2, Pipe Dreams, map, Level 3 entrance, Electrical Station, Level Fun entrance, maintenance tunnel, steam hazard, navigation, Walkthrough',
       },
@@ -294,7 +294,7 @@ export default [
       tags: ['The Poolrooms', 'Dark-Tiled Rooms', 'Hydrolitis Plague'],
       isHome: false,
       seo: {
-        title: 'Level 37 The Poolrooms Map Walkthrough: Dark-Tiled Rooms & Spawn Points - Escape the Backrooms',
+        title: 'Escape the Backrooms · Level 37 Map – Dark tiles',
         description: 'Complete map guide for Level 37 The Poolrooms. Navigate spawn points, avoid Dark-Tiled Rooms with Hydrolitis Plague, find Level ! entrance and The Hub Door, and avoid Hot Water Zone.',
         keywords: 'Level 37, The Poolrooms, map, Dark-Tiled Rooms, Hydrolitis Plague, spawn points, Level !, The Hub Door, Hot Water Zone, sanity restoration, Walkthrough',
       },
@@ -401,7 +401,7 @@ export default [
       tags: ['Electrical Station', 'Breakers', 'Hounds', 'Zones'],
       isHome: false,
       seo: {
-        title: 'Level 3 Electrical Station Map Walkthrough: Breakers, Zones & Hounds - Escape the Backrooms',
+        title: 'Escape the Backrooms · Level 3 Map – Breakers and Hounds',
         description: 'Complete map guide for Level 3 Electrical Station. Navigate through East Substation, West Substation, and Generator zones. Find and activate all breakers, avoid Hounds, and solve fuse box puzzles to unlock the exit.',
         keywords: 'Level 3, Electrical Station, map, breakers, East Substation, West Substation, Generator, Hound, fuse box, Triway, Colored Wires, electric puddle, Walkthrough',
       },
@@ -662,7 +662,7 @@ export default [
       tags: ['Abandoned Office', 'Vending Machines', 'CCTV', 'Windows'],
       isHome: false,
       seo: {
-        title: 'Level 4 Abandoned Office Map Walkthrough: Vending Machine & CCTV Puzzles - Escape the Backrooms',
+        title: 'Escape the Backrooms · Level 4 Map – Vending machines and cameras',
         description: 'Complete map guide for Level 4 Abandoned Office. Solve vending machine counting puzzles, navigate past CCTV cameras without being spotted, avoid Windows entities, and reach Level 5.',
         keywords: 'Level 4, Abandoned Office, map, vending machine, CCTV, security camera, Windows entity, counting puzzle, crowbar, Walkthrough',
       },
@@ -780,7 +780,7 @@ export default [
       tags: ['The Suburbs', 'Safe Houses', 'Unsafe Houses', 'Wretch'],
       isHome: false,
       seo: {
-        title: 'Level 9 The Suburbs Map Walkthrough: Safe Houses, Computers & Wretches - Escape the Backrooms',
+        title: 'Escape the Backrooms · Level 9 Map – Safe houses and terminals',
         description: 'Complete map guide for Level 9 The Suburbs. Navigate between Safe Houses and Unsafe Houses, find and activate computers, avoid Wretches, get Administrator Card from Abandoned Outpost, and unlock Level 10 entrance.',
         keywords: 'Level 9, The Suburbs, map, Safe Houses, Unsafe Houses, computers, Wretch, Administrator Card, Abandoned Outpost, Level 10, The Hub, Walkthrough',
       },

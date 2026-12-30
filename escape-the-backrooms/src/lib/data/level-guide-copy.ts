@@ -8,8 +8,6 @@ interface LevelGuideCopy {
   duration: string
   watchVideo: string
   embeddedVideo: string
-  researchIntro: string
-  checks: readonly string[]
   multiplayerNotes: Record<number, string>
 }
 
@@ -172,23 +170,15 @@ const spanishNotes: Record<number, string> = {
 const sharedCopy: Record<Locale, Omit<LevelGuideCopy, 'multiplayerNotes'>> = {
   en: {
     highlights: 'Level Highlights', videoChapters: 'Video chapters', author: 'Author', updated: 'Updated', duration: 'Duration', watchVideo: 'Watch this walkthrough on YouTube', embeddedVideo: 'Video walkthrough',
-    researchIntro: 'We use this as the quick “don’t make the same mistake twice” checklist. If your room, spawn, or prompt does not match the video, stop and check the normal route first—patches and co-op timing can make an old shortcut look tempting when it simply will not work.',
-    checks: ['Make sure this is actually the step you are on. If an item or prompt is missing, backtrack one room and check the inventory first.', 'Look around slowly before guessing. Props can hide chairs, switches, notes, and pickups; a second camera angle is usually faster than brute force.', 'Call out what was pressed, collected, or opened. It prevents the classic “we all thought somebody did it” reset.', 'If a skip behaves inconsistently, leave it and take the intended route. A clean run beats getting stuck in geometry.'],
   },
   de: {
     highlights: 'Highlights des Levels', videoChapters: 'Videokapitel', author: 'Autor', updated: 'Aktualisiert', duration: 'Dauer', watchVideo: 'Diesen Lösungsweg auf YouTube ansehen', embeddedVideo: 'Video-Lösungsweg',
-    researchIntro: 'Diese Liste ist unser kurzer Check gegen vermeidbare Wiederholungen. Passen Raum, Startpunkt oder Einblendung nicht zum Video, prüfen wir zuerst den normalen Weg – Updates und Mehrspieler-Timing können alte Abkürzungen unbrauchbar machen.',
-    checks: ['Prüft zuerst, ob ihr wirklich an diesem Schritt seid. Fehlt ein Gegenstand oder eine Einblendung, geht einen Raum zurück und kontrolliert das Inventar.', 'Schaut euch in Ruhe um, bevor ihr ratet. Möbel können Schalter, Notizen oder Gegenstände verdecken; ein anderer Blickwinkel ist meist schneller als Ausprobieren.', 'Sagt an, was gedrückt, aufgenommen oder geöffnet wurde. So vermeidet ihr den typischen Neustart, weil alle dachten, jemand anderes habe es erledigt.', 'Verhält sich eine Abkürzung unzuverlässig, nehmt den vorgesehenen Weg. Ein sauberer Lauf ist besser als in der Geometrie festzustecken.'],
   },
   fr: {
     highlights: 'Temps forts du niveau', videoChapters: 'Chapitres de la vidéo', author: 'Auteur', updated: 'Mis à jour', duration: 'Durée', watchVideo: 'Voir ce guide sur YouTube', embeddedVideo: 'Guide vidéo',
-    researchIntro: 'Cette liste nous évite de refaire deux fois la même erreur. Si la salle, le point de départ ou l’interaction diffère de la vidéo, vérifiez d’abord l’itinéraire normal : une mise à jour ou le timing multijoueur peut rendre un ancien raccourci inutilisable.',
-    checks: ['Vérifiez que vous êtes bien à cette étape. Si un objet ou une interaction manque, revenez d’une salle et contrôlez l’inventaire.', 'Observez tranquillement avant d’essayer au hasard. Le décor peut cacher une chaise, un interrupteur, une note ou un objet ; changer d’angle est souvent plus rapide.', 'Annoncez ce qui a été actionné, ramassé ou ouvert. Cela évite le redémarrage classique où chacun pensait qu’un autre s’en était chargé.', 'Si un raccourci réagit de façon irrégulière, reprenez la route prévue. Mieux vaut un passage propre qu’un personnage coincé dans le décor.'],
   },
   es: {
     highlights: 'Momentos destacados del nivel', videoChapters: 'Capítulos del vídeo', author: 'Autor', updated: 'Actualizado', duration: 'Duración', watchVideo: 'Ver esta guía en YouTube', embeddedVideo: 'Guía en vídeo',
-    researchIntro: 'Usamos esta lista para no repetir el mismo error. Si la sala, el punto de aparición o la interacción no coinciden con el vídeo, comprobad primero la ruta normal: una actualización o el ritmo del multijugador pueden inutilizar un atajo antiguo.',
-    checks: ['Comprobad que estáis realmente en este paso. Si falta un objeto o una interacción, volved una sala y revisad primero el inventario.', 'Mirad alrededor con calma antes de adivinar. El escenario puede ocultar sillas, interruptores, notas u objetos; cambiar el ángulo suele ser más rápido.', 'Anunciad lo que se ha pulsado, recogido o abierto. Así se evita el típico reinicio porque todos creían que lo había hecho otra persona.', 'Si un atajo funciona de forma irregular, tomad la ruta prevista. Es mejor una vuelta limpia que quedar atrapado en el escenario.'],
   },
 }
 
@@ -204,4 +194,227 @@ export function getLocalizedMultiplayerNote(locale: Locale, levelId: string | nu
   const numericId = typeof levelId === 'number' ? levelId : Number.parseInt(String(levelId).replace(/\D/g, ''), 10)
   const copy = getLevelGuideCopy(locale)
   return copy.multiplayerNotes[Number.isFinite(numericId) ? numericId : 1] ?? copy.multiplayerNotes[1]
+}
+
+const routeChecks: Record<number, Record<Locale, string>> = {
+  1: {
+    en: "Fit the ladder pieces before searching above the frame. Take the key before leaving the ladder. The Afterparty update fixed a crossplay checkpoint that could start the group near the exit.",
+    de: "Setz die Leiter zusammen und nimm oben den Schlüssel mit, bevor du zum Ausgang gehst. Das Afterparty-Update hat den Crossplay-Fehler behoben, durch den die Gruppe direkt beim Ausgang starten konnte.",
+    fr: "Remonte l’échelle et récupère la clé en haut avant de rejoindre la sortie. La mise à jour Afterparty a corrigé le point de contrôle qui pouvait faire apparaître le groupe près de la sortie en jeu multiplateforme.",
+    es: "Monta la escalera y recoge la llave de arriba antes de ir a la salida. La actualización Afterparty corrigió el punto de control que podía dejar al grupo junto a la salida en juego cruzado.",
+  },
+  2: {
+    en: "Write down car colours in groups. At the locks, count keys in hand, not rooms searched.",
+    de: "Notiere die Autofarben gruppenweise. Zähl vor den Schlössern die Schlüssel im Inventar.",
+    fr: "Note les couleurs des voitures par groupe. Devant les serrures, compte les clés en poche.",
+    es: "Apunta los colores de los coches por grupos. Cuenta las llaves que llevas al llegar a las cerraduras.",
+  },
+  3: {
+    en: "Once the chase starts, stay on the pipe run. Take the grated opening on the left at the last fork.",
+    de: "Bleib bei der Flucht an den Rohren. Nimm an der letzten Gabelung links den Durchgang mit Gitter.",
+    fr: "Pendant la course, longe les tuyaux. À la dernière bifurcation, vise l’ouverture grillagée à gauche.",
+    es: "Sigue las tuberías durante la persecución. En el último cruce busca la abertura con reja de la izquierda.",
+  },
+  4: {
+    en: "Before crossing a dark room, pick a door you can close. Save the flashlight for the Hound’s eyes.",
+    de: "Such vor jedem dunklen Raum eine Tür, die du schließen kannst. Leuchte dem Hound beim Angriff in die Augen.",
+    fr: "Repère une porte à refermer avant de traverser. Vise les yeux du Hound avec la lampe quand il charge.",
+    es: "Localiza una puerta que puedas cerrar. Cuando ataque el Hound, apunta a los ojos con la linterna.",
+  },
+  5: {
+    en: "Recount from the opposite corner before changing a vending machine digit. Wait for the camera to turn away before leaving cover.",
+    de: "Zähl aus der gegenüberliegenden Ecke nach, bevor du eine Ziffer änderst. Warte in Deckung, bis die Kamera wegschwenkt.",
+    fr: "Recompte depuis le coin opposé avant de modifier un chiffre. Attends que la caméra pivote pour sortir.",
+    es: "Vuelve a contar desde la esquina opuesta antes de cambiar una cifra. Sal cuando la cámara mire hacia otro lado.",
+  },
+  6: {
+    en: "Keep the spray for small moths. Pick up their jelly and take it to the dumbwaiter.",
+    de: "Heb das Spray für kleine Motten auf. Sammle ihr Gelee ein und bring es zum Speiseaufzug.",
+    fr: "Garde le spray pour les petits papillons. Ramasse la gelée et rapporte-la au monte-plats.",
+    es: "Reserva el espray para las polillas pequeñas. Recoge la gelatina y llévala al montaplatos.",
+  },
+  7: {
+    en: "Read the mailbox before trying a door. Keep the flashlight ready near room 21.",
+    de: "Lies den Hinweis am Briefkasten, bevor du eine Tür probierst. Halt bei Zimmer 21 die Lampe bereit.",
+    fr: "Lis l’indice de la boîte aux lettres avant de choisir une porte. Prépare ta lampe près de la chambre 21.",
+    es: "Lee la pista del buzón antes de elegir puerta. Ten lista la linterna cerca de la habitación 21.",
+  },
+  8: {
+    en: "If the temperature climbs, back up and check for a moth. A colder reading alone won’t tell you which door is real.",
+    de: "Steigt die Temperatur, geh zurück und such nach der Motte. Ein niedriger Wert verrät dir nicht die richtige Tür.",
+    fr: "Si la température monte, recule et cherche le papillon. Le froid seul ne suffit pas à reconnaître la bonne porte.",
+    es: "Si sube la temperatura, retrocede y busca la polilla. Una lectura baja no indica cuál es la puerta buena.",
+  },
+  9: {
+    en: "Watch a full burst before crossing the steam. Line up the next gap before sprinting past the pipes.",
+    de: "Warte einen Dampfstoß ab. Richte dich vor dem Sprint an der nächsten Lücke aus.",
+    fr: "Observe un jet de vapeur entier. Aligne-toi avec le passage suivant avant de sprinter.",
+    es: "Espera a que termine el chorro de vapor. Encara el siguiente hueco antes de correr.",
+  },
+  10: {
+    en: "Choose the exit before stepping through. The purple door with balloons leads to Afterparty, while the direct route skips it.",
+    de: "Wähl den Ausgang bewusst. Die violette Ballontür führt zur Afterparty, der direkte Weg lässt sie aus.",
+    fr: "Choisis ta sortie. La porte violette aux ballons mène à l’Afterparty, le trajet direct l’évite.",
+    es: "Elige la salida. La puerta morada con globos lleva a Afterparty y la ruta directa se salta esa zona.",
+  },
+  11: {
+    en: "Stay out of deep, dark pools. If you reach the Hub by mistake, look for the door marked 37.",
+    de: "Meide tiefe, dunkle Becken. Bist du im Hub gelandet, such die Tür mit der 37.",
+    fr: "Évite les bassins sombres et profonds. Dans le Hub, retrouve la porte marquée 37.",
+    es: "Evita las piscinas oscuras y profundas. Si acabas en el Hub, busca la puerta con el 37.",
+  },
+  12: {
+    en: "Keep your view two obstacles ahead. Straighten up after each dodge so the next hospital bed doesn’t trap you against the wall.",
+    de: "Schau zwei Hindernisse voraus. Lauf nach dem Ausweichen wieder gerade, damit dich das nächste Bett nicht an der Wand einklemmt.",
+    fr: "Regarde deux obstacles plus loin. Redresse ta course après chaque écart pour éviter de te coincer entre un lit et le mur.",
+    es: "Mira dos obstáculos por delante. Endereza la carrera tras cada esquiva para no quedar entre una cama y la pared.",
+  },
+  13: {
+    en: "Check the tape count at the computer. Locate a hiding place before searching another library aisle.",
+    de: "Prüf den Kassettenstand am Rechner. Such vor dem nächsten Regalgang ein Versteck.",
+    fr: "Vérifie le nombre de cassettes à l’ordinateur. Repère une cachette avant de changer de rayon.",
+    es: "Comprueba las cintas en el ordenador. Localiza un escondite antes de cambiar de pasillo.",
+  },
+  14: {
+    en: "Pick a house before nightfall. Leave enough daylight to get back from the van.",
+    de: "Such vor Einbruch der Nacht ein Haus. Plane für den Rückweg vom Lieferwagen genug Tageslicht ein.",
+    fr: "Choisis une maison avant la nuit. Garde assez de jour pour revenir de la camionnette.",
+    es: "Elige una casa antes del anochecer. Calcula la luz que necesitas para volver de la furgoneta.",
+  },
+  15: {
+    en: "Pause between LiDAR sweeps and listen. If you hear movement nearby, let it pass before crossing the room.",
+    de: "Hör zwischen zwei LiDAR-Scans hin. Lass Schritte vorbeiziehen, bevor du den Raum querst.",
+    fr: "Entre deux balayages LiDAR, écoute. Laisse passer les bruits de pas avant de traverser.",
+    es: "Escucha entre barridos del LiDAR. Espera a que se alejen los pasos antes de cruzar.",
+  },
+  16: {
+    en: "Line up the boat with a visible landmark. Check your heading again before jumping into open water.",
+    de: "Richte das Boot an einer Landmarke aus. Prüfe die Richtung noch einmal vor dem Sprung ins Wasser.",
+    fr: "Oriente le bateau vers un repère visible. Vérifie ton cap avant de sauter à l’eau.",
+    es: "Orienta la barca hacia un punto visible. Comprueba el rumbo antes de saltar al agua.",
+  },
+  17: {
+    en: "Locate the far end of the suspension bridge first. Keep your beam off the large moths in the cave.",
+    de: "Such zuerst das andere Ende der Hängebrücke. Leuchte die großen Motten in der Höhle nicht an.",
+    fr: "Repère l’autre bout du pont suspendu. Évite d’éclairer les gros papillons dans la grotte.",
+    es: "Localiza el otro extremo del puente colgante. Evita iluminar las polillas grandes de la cueva.",
+  },
+  19: {
+    en: "Listen for heavy steps before leaving a terminal. Check the house for a Wretch before using it as cover.",
+    de: "Achte am Terminal auf schwere Schritte. Prüfe das Haus auf Wretches, bevor du dich darin versteckst.",
+    fr: "Écoute les pas lourds avant de quitter le terminal. Vérifie qu’aucun Wretch ne rôde dans la maison où tu comptes entrer.",
+    es: "Escucha si hay pisadas fuertes antes de dejar el terminal. Comprueba si hay un Wretch en la casa antes de refugiarte.",
+  },
+  20: {
+    en: "Keep a windmill in view as you enter the wheat. A chainsaw means run, even if looking back stopped the Stalker.",
+    de: "Behalt im Weizen eine Mühle im Blick. Hörst du die Kettensäge, lauf, auch wenn ein Blick zurück den Stalker gestoppt hat.",
+    fr: "Garde un moulin en vue dans le blé. Au bruit de la tronçonneuse, cours, même si ton regard a arrêté le Stalker.",
+    es: "Mantén un molino a la vista en el trigo. Si oyes la motosierra, corre aunque mirar atrás haya frenado al Stalker.",
+  },
+  21: {
+    en: "Read the ticket before leaving the arcade. If you’re aiming for the true ending, check the elevator card route first.",
+    de: "Lies das Ticket vor dem Verlassen der Spielhalle. Für das wahre Ende prüfe zuerst den Weg mit der Aufzugskarte.",
+    fr: "Lis le ticket avant de quitter la salle. Pour la vraie fin, vérifie d’abord le trajet avec la carte d’ascenseur.",
+    es: "Lee el billete antes de salir de los recreativos. Para el final verdadero, revisa primero la ruta de la tarjeta del ascensor.",
+  },
+  22: {
+    en: "Pair each lower gate with its upper partner on the blueprint. Mark a pair only after checking both floors.",
+    de: "Ordne auf dem Bauplan jedem unteren Tor das obere zu. Hak das Paar erst nach beiden Etagen ab.",
+    fr: "Associe chaque grille du bas à celle du haut sur le plan. Coche la paire après avoir vérifié les deux étages.",
+    es: "Empareja cada verja inferior con la superior en el plano. Marca la pareja tras revisar ambas plantas.",
+  },
+  23: {
+    en: "Check the pressure plates before the chase. Memorise the first turn before dropping down the stairs.",
+    de: "Prüf vor der Flucht die Druckplatten. Merk dir vor dem Sprung an der Treppe die erste Kurve.",
+    fr: "Vérifie les dalles avant la poursuite. Retiens le premier virage avant de sauter dans l’escalier.",
+    es: "Comprueba las placas antes de la persecución. Memoriza el primer giro antes de saltar por la escalera.",
+  },
+  24: {
+    en: "Check which TV is actually inside the freight lift. Track A, B and C separately as you change floors. The Afterparty update fixed players falling through the floor as the lift goes up.",
+    de: "Schau nach, welcher Fernseher im Lastenaufzug steht. Notiere beim Etagenwechsel A, B und C einzeln. Seit dem Afterparty-Update sollte man bei der Fahrt nach oben nicht mehr durch den Aufzugboden fallen.",
+    fr: "Regarde quel téléviseur est dans le monte-charge. Note séparément les étages de A, B et C. Le correctif Afterparty empêche de passer à travers le plancher de l’ascenseur pendant la montée.",
+    es: "Mira qué televisor está en el montacargas. Anota por separado las plantas de A, B y C. La actualización Afterparty corrigió el fallo que hacía atravesar el suelo del ascensor al subir.",
+  },
+  25: {
+    en: "Count the valves again after each phase. The groups of four, three and seven have separate totals.",
+    de: "Zähl die Ventile in jeder Phase neu. Die Gruppen mit vier, drei und sieben zählen getrennt.",
+    fr: "Repars de zéro à chaque phase. Compte séparément les groupes de quatre, trois et sept vannes.",
+    es: "Empieza de cero en cada fase. Cuenta por separado los grupos de cuatro, tres y siete válvulas.",
+  },
+  26: {
+    en: "Feed all four keys into the machine. For Winter Playpark, look for the well behind the gate.",
+    de: "Steck alle vier Schlüssel in die Maschine. Für Winter Playpark such den Brunnen hinter dem Tor.",
+    fr: "Insère les quatre clés dans la machine. Pour Winter Playpark, cherche le puits derrière la grille.",
+    es: "Mete las cuatro llaves en la máquina. Para ir a Winter Playpark, busca el pozo tras la verja.",
+  },
+  27: {
+    en: "Wait for the Partypooper to stand before moving. If you lose sight of the green light, stop at cover.",
+    de: "Warte, bis der Partypooper aufsteht. Verlierst du das grüne Licht, bleib in Deckung.",
+    fr: "Attends que le Partypooper se relève. Si tu perds la lumière verte, reste à couvert.",
+    es: "Espera a que el Partypooper se levante. Si pierdes la luz verde, quédate a cubierto.",
+  },
+  28: {
+    en: "Check the photo list for your party size. Confirm each shot registered before leaving the hiding place.",
+    de: "Prüf die Fotoliste für eure Gruppengröße. Verlass das Versteck erst, wenn das Foto zählt.",
+    fr: "Vérifie la liste des photos selon la taille du groupe. Attends la validation du cliché avant de quitter ta cachette.",
+    es: "Revisa la lista de fotos según el tamaño del grupo. Confirma que cuenta la foto antes de salir del escondite.",
+  },
+  29: {
+    en: "Check your ID card at the bunker doors. Distinguish the portal to 931 from the elevator before entering.",
+    de: "Prüf deinen Ausweis an den Bunkertüren. Unterscheide das Portal zu 931 vom Aufzug, bevor du einsteigst.",
+    fr: "Vérifie ton badge aux portes du bunker. Distingue le portail vers le 931 de l’ascenseur avant d’entrer.",
+    es: "Revisa la tarjeta en las puertas del búnker. Distingue el portal al 931 del ascensor antes de entrar.",
+  },
+  30: {
+    en: "Match each tube to its colour before moving the next passenger. Leave a clear path away from the fans.",
+    de: "Ordne die Rohre nach Farbe zu, bevor du die nächste Person trägst. Lass einen Fluchtweg von den Ventilatoren frei.",
+    fr: "Associe les tubes par couleur avant de transporter la personne suivante. Garde un passage libre loin des ventilateurs.",
+    es: "Empareja los tubos por color antes de cargar con otra persona. Deja una vía de escape lejos de los ventiladores.",
+  },
+  31: {
+    en: "Take the knife before crossing the grass. Find the next cart lever before you leave solid ground.",
+    de: "Nimm das Messer vor der Grasfläche mit. Such den nächsten Wagenhebel vom festen Boden aus.",
+    fr: "Prends le couteau avant de traverser l’herbe. Repère le prochain levier du chariot depuis le sol ferme.",
+    es: "Coge el cuchillo antes de cruzar la hierba. Localiza la siguiente palanca del carro desde suelo firme.",
+  },
+  32: {
+    en: "Only attempt the spider grab if you want the secret detour. The locked door with knocking is a landmark once inside.",
+    de: "Lass dich nur für den Geheimweg von der Spinne greifen. Drinnen erkennst du die verschlossene Tür am Klopfen.",
+    fr: "Laisse l’araignée t’attraper uniquement pour le détour secret. À l’intérieur, repère la porte fermée aux coups frappés.",
+    es: "Deja que te atrape la araña solo si buscas el desvío secreto. Dentro, reconoce la puerta cerrada por los golpes.",
+  },
+  33: {
+    en: "Keep Mr. Kitty in view when backing away. Check the next doorway before breaking eye contact.",
+    de: "Geh rückwärts und behalt Mr. Kitty im Blick. Prüf den nächsten Durchgang vor dem Wegschauen.",
+    fr: "Recule en gardant Mr. Kitty en vue. Vérifie la prochaine porte avant de détourner les yeux.",
+    es: "Retrocede sin perder de vista a Mr. Kitty. Mira dónde está la siguiente puerta antes de apartar la vista.",
+  },
+  34: {
+    en: "Check the NC card before entering the stairwell. Read the floor number again as you approach 94.",
+    de: "Prüf die NC-Karte vor dem Treppenhaus. Lies kurz vor der 94 die Etagennummer erneut.",
+    fr: "Vérifie la carte NC avant l’escalier. Relis le numéro d’étage à l’approche du 94.",
+    es: "Comprueba la tarjeta NC antes de entrar en la escalera. Revisa la planta al acercarte a la 94.",
+  },
+  35: {
+    en: "Use the card in the M.E.G. lift. Count four activated cabinets before looking for the Janitor.",
+    de: "Benutz die Karte im M.E.G.-Aufzug. Zähl vier aktivierte Automaten, bevor du den Hausmeister suchst.",
+    fr: "Passe la carte dans l’ascenseur M.E.G. Compte quatre bornes activées avant de chercher le concierge.",
+    es: "Usa la tarjeta en el ascensor de M.E.G. Cuenta cuatro máquinas activadas antes de buscar al conserje.",
+  },
+  36: {
+    en: "Locate all four levers before pulling one. Keep 415314 for the courtyard keypad.",
+    de: "Such alle vier Hebel vor dem ersten Zug. Gib 415314 am Tastenfeld im Hof ein.",
+    fr: "Repère les quatre leviers avant d’en actionner un. Réserve le code 415314 au clavier de la cour.",
+    es: "Localiza las cuatro palancas antes de tirar de una. Usa 415314 en el teclado del patio.",
+  },
+  37: {
+    en: "Read the container colours for this run. Pick up loose blue balls before reaching the hoops. The Afterparty update fixed a fall through the map when doubling back for missed items.",
+    de: "Lies die Behälterfarben dieser Runde ab. Sammle einzelne blaue Bälle vor den Körben ein. Das Afterparty-Update hat den Fehler behoben, durch den man auf dem Rückweg durch den Boden fallen konnte.",
+    fr: "Relève les couleurs des récipients de cette partie. Ramasse les balles bleues isolées avant les paniers. La mise à jour Afterparty a corrigé une chute à travers le décor lorsqu’on revenait sur ses pas.",
+    es: "Anota los colores de los recipientes de esta partida. Recoge las bolas azules sueltas antes de llegar a las canastas. La actualización Afterparty corrigió la caída a través del mapa al volver sobre tus pasos.",
+  },
+}
+
+export function getRouteCheck(locale: Locale, id: string | number) {
+  return routeChecks[Number(id)]?.[locale]
 }

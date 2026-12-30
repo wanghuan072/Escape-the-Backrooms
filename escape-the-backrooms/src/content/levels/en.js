@@ -1,4 +1,6 @@
+import { updateGuides } from './afterparty.js'
 import { level011, level421 } from './en-new-levels.js'
+const [afterparty, winter, furniture] = updateGuides('en')
 
 export default [
   {
@@ -1077,6 +1079,7 @@ export default [
         </ul>
       `,
   },
+  afterparty,
   {
     id: 11,
     title: 'Escape the Backrooms: Level 37',
@@ -2675,6 +2678,7 @@ export default [
     `,
   },
 
+  winter, furniture,
   {
     id: 27,
     title: 'Escape the Backrooms Level 52 Guide: School Halls & Bounty Hunter Path',

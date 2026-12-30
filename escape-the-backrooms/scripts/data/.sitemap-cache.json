@@ -1,499 +1,531 @@
 {
   "https://escapethebackrooms.org/": {
-    "hash": "d23e9521bb814141",
-    "lastmod": "2026-09-08"
+    "hash": "867782dd291849c6",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/": {
-    "hash": "d00c01b2b128c5eb",
-    "lastmod": "2026-09-08"
+    "hash": "578f60b3f447df6e",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/": {
-    "hash": "11f7b153e38f674d",
-    "lastmod": "2026-09-08"
+    "hash": "a7407f04abddd012",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/": {
-    "hash": "dfa700e845415e69",
-    "lastmod": "2026-09-08"
+    "hash": "d4f0c288f196683a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels": {
-    "hash": "d08090eefd87b4a9",
-    "lastmod": "2026-09-08"
+    "hash": "c0019e11ffaa3014",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels": {
-    "hash": "c741e446c9530569",
-    "lastmod": "2026-09-08"
+    "hash": "acaeeca36c882c7b",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels": {
-    "hash": "101c00bd6e9ae919",
-    "lastmod": "2026-09-08"
+    "hash": "32f8e6bde1d4182d",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels": {
-    "hash": "76bdfbbd2291bc45",
-    "lastmod": "2026-09-08"
+    "hash": "29f9edb5b82e729a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities": {
-    "hash": "5e4a8e855db36a61",
-    "lastmod": "2026-09-08"
+    "hash": "e75109eada13a55f",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities": {
-    "hash": "861457baf3439359",
-    "lastmod": "2026-09-08"
+    "hash": "e3bef02b8773eaa4",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities": {
-    "hash": "b3b69305a820b5a0",
-    "lastmod": "2026-09-08"
+    "hash": "11608b919587da2e",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities": {
-    "hash": "c44234ad19a9caa8",
-    "lastmod": "2026-09-08"
+    "hash": "39835848fb797c16",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/maps-keys": {
-    "hash": "54de67dca8a9774b",
-    "lastmod": "2026-09-08"
+    "hash": "b93122542785ed53",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/maps-keys": {
-    "hash": "998e33f51128859a",
-    "lastmod": "2026-09-08"
+    "hash": "fc9d13f395df90f0",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/maps-keys": {
-    "hash": "d58d6ad25954a995",
-    "lastmod": "2026-09-08"
+    "hash": "477d6cade9c710b4",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/maps-keys": {
-    "hash": "06c683408745d3b5",
-    "lastmod": "2026-09-08"
+    "hash": "106ea3ff0cfe8f3d",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/codes-solutions": {
-    "hash": "5f4b6bf22b4b58f1",
-    "lastmod": "2026-09-08"
+    "hash": "a0fa37a7c9506dcc",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/codes-solutions": {
-    "hash": "9f1ab2b082d6bec7",
-    "lastmod": "2026-09-08"
+    "hash": "66ea030c1f44aa4d",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/codes-solutions": {
-    "hash": "b933b6b668c38417",
-    "lastmod": "2026-09-08"
+    "hash": "c34ecc2907a3e423",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/codes-solutions": {
-    "hash": "b924f6fa3011078a",
-    "lastmod": "2026-09-08"
+    "hash": "08b2516a83960230",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/backrooms-games": {
-    "hash": "456b56d60b18a975",
-    "lastmod": "2026-09-08"
+    "hash": "7006694435cffcf9",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/backrooms-games": {
-    "hash": "f5e0d3ae1959242d",
-    "lastmod": "2026-09-08"
+    "hash": "b11d15650927b7bb",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/backrooms-games": {
-    "hash": "333435f1303a389f",
-    "lastmod": "2026-09-08"
+    "hash": "02ecb6687f8dde8a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/backrooms-games": {
-    "hash": "e30cc577c0ead38b",
-    "lastmod": "2026-09-08"
+    "hash": "937773567fc56eb8",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/search": {
-    "hash": "3cac65a0a5e03898",
-    "lastmod": "2026-09-08"
+    "hash": "dd34fa25b679fa49",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/search": {
-    "hash": "a9ec4022fb6832e4",
-    "lastmod": "2026-09-08"
+    "hash": "ad72f8e510cc6c72",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/search": {
-    "hash": "8afdb9afe0237f36",
-    "lastmod": "2026-09-08"
+    "hash": "6eeae93ab4ed4cd3",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/search": {
-    "hash": "4252d259df13f7d6",
-    "lastmod": "2026-09-08"
+    "hash": "a22c8788843d60b9",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/privacy-policy": {
-    "hash": "ee01635e1d15db82",
-    "lastmod": "2026-09-08"
+    "hash": "0155b54b41bbc10a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/privacy-policy": {
-    "hash": "669ad2032a44c4e2",
-    "lastmod": "2026-09-08"
+    "hash": "435657d1ccc494d4",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/privacy-policy": {
-    "hash": "4ff3118b4034439c",
-    "lastmod": "2026-09-08"
+    "hash": "fde2c77a509f7dfa",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/privacy-policy": {
-    "hash": "318a2bc515d08799",
-    "lastmod": "2026-09-08"
+    "hash": "4149e2c18cb9673c",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/terms-of-service": {
-    "hash": "4851c8ba89309a27",
-    "lastmod": "2026-09-08"
+    "hash": "ad00cfa537d4db74",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/terms-of-service": {
-    "hash": "79cd7bfe2539dcb0",
-    "lastmod": "2026-09-08"
+    "hash": "78f5a5e6db9a8b07",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/terms-of-service": {
-    "hash": "3586fe8917eddd3e",
-    "lastmod": "2026-09-08"
+    "hash": "264e75eea31d30b6",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/terms-of-service": {
-    "hash": "cf5eee329502050f",
-    "lastmod": "2026-09-08"
+    "hash": "f97f10ce6f7c3685",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/copyright": {
-    "hash": "65b20d0aab7902dc",
-    "lastmod": "2026-09-08"
+    "hash": "efbb652ec24e08ad",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/copyright": {
-    "hash": "4566503dde1a2b6b",
-    "lastmod": "2026-09-08"
+    "hash": "ff083760763b336e",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/copyright": {
-    "hash": "013ae21fa1c4b671",
-    "lastmod": "2026-09-08"
+    "hash": "dba40493bc52e649",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/copyright": {
-    "hash": "a99996185c566df6",
-    "lastmod": "2026-09-08"
+    "hash": "ee92045e8fc83caa",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/about-us": {
-    "hash": "81c3d7bb70569101",
-    "lastmod": "2026-09-08"
+    "hash": "1d0eb81fc0d61fb6",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/about-us": {
-    "hash": "d6a16ce67bfec9cd",
-    "lastmod": "2026-09-08"
+    "hash": "63b16b14eb1328bf",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/about-us": {
-    "hash": "50bb110ac505b790",
-    "lastmod": "2026-09-08"
+    "hash": "d83890c827b3ca4c",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/about-us": {
-    "hash": "8b6968d678c42023",
-    "lastmod": "2026-09-08"
+    "hash": "d105499bdcb4ea6b",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/contact-us": {
-    "hash": "faa573596770d815",
-    "lastmod": "2026-09-08"
+    "hash": "3270f307f495c624",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/contact-us": {
-    "hash": "cbdd00203c617cf0",
-    "lastmod": "2026-09-08"
+    "hash": "dcd121513d7a8003",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/contact-us": {
-    "hash": "838aa3f15e7a58ed",
-    "lastmod": "2026-09-08"
+    "hash": "af50f654a956ca51",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/contact-us": {
-    "hash": "9eea9a2f7f6c87bb",
-    "lastmod": "2026-09-08"
+    "hash": "c07f1c644b385261",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/wanderer": {
-    "hash": "f390e0b512f7eea5",
-    "lastmod": "2026-09-07"
+    "hash": "5134f8603157c252",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/bacteria": {
-    "hash": "f6ffdd4739ad0cd2",
-    "lastmod": "2026-09-07"
+    "hash": "ed44c45b5feb33cd",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/skin-stealer": {
-    "hash": "85c7cb458385a963",
-    "lastmod": "2026-09-07"
+    "hash": "3fa9a33bd8e591cb",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/smiler": {
-    "hash": "6777096195143dd2",
-    "lastmod": "2026-09-07"
+    "hash": "cba44e4822eb7dd5",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/hound": {
-    "hash": "e786b55d11dd5d78",
-    "lastmod": "2026-09-07"
+    "hash": "e7e675745029ffa9",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/male-deathmoth": {
-    "hash": "3329b3b763b1cdde",
-    "lastmod": "2026-09-07"
+    "hash": "8a93d54940454469",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/female-deathmoth": {
-    "hash": "1e9fd0b822bc6749",
-    "lastmod": "2026-09-08"
+    "hash": "30a445c73306450d",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/partygoer": {
-    "hash": "371183457d5c3f8d",
-    "lastmod": "2026-09-07"
+    "hash": "3097c97e91b96db1",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/scratcher": {
-    "hash": "bb4b685c16819b2e",
-    "lastmod": "2026-09-07"
+    "hash": "9bfc46a73122afdf",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/wretch": {
-    "hash": "0d53042cf3977cf9",
-    "lastmod": "2026-09-07"
+    "hash": "eef535a10211321b",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/mr-kitty": {
-    "hash": "5d7f7f037b1c9ff6",
-    "lastmod": "2026-09-07"
+    "hash": "41c0a49eaaf04e92",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/clump": {
-    "hash": "c323f98c2c0e3964",
-    "lastmod": "2026-09-14"
+    "hash": "6486ae7b12c5693f",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/animation": {
-    "hash": "c2e3e2cd50a5dd85",
-    "lastmod": "2026-09-14"
+    "hash": "0d9b51236f272b29",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/aranea-membri": {
-    "hash": "1b19b7c8f3fc980a",
-    "lastmod": "2026-09-14"
+    "hash": "816c6244cf23b36f",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/window": {
-    "hash": "7434401f3b79438d",
-    "lastmod": "2026-09-14"
+    "hash": "1f60ee4177bcbfb4",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/party-host": {
-    "hash": "5fea152cda5889b8",
-    "lastmod": "2026-09-14"
+    "hash": "558378e2aac41eed",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/neighborhood-watch": {
-    "hash": "9da0c688c91b7547",
-    "lastmod": "2026-09-30"
+    "hash": "769df7b9477134fd",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/faceling": {
-    "hash": "1ae9120d86b24b5f",
-    "lastmod": "2026-09-30"
+    "hash": "48fd4d935fa71bc8",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/entities/partypooper": {
-    "hash": "ded9321d776c9e09",
-    "lastmod": "2026-09-30"
+    "hash": "7942f59f2fa51f63",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/entities/snow-angel": {
+    "hash": "5d9033e0459ff528",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/entities/strangler": {
+    "hash": "f7f22f54c008d9fe",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/wanderer": {
-    "hash": "e39c1c9478bf41ee",
-    "lastmod": "2026-09-07"
+    "hash": "d72f43c2c629f43a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/bacteria": {
-    "hash": "8b07738746f6c551",
-    "lastmod": "2026-09-07"
+    "hash": "d5067570b7ae58f8",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/skin-stealer": {
-    "hash": "614f4e274164a3b5",
-    "lastmod": "2026-09-07"
+    "hash": "98254d6b8e9ceefe",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/smiler": {
-    "hash": "1062c7a02f511c9a",
-    "lastmod": "2026-09-07"
+    "hash": "7ba424610deae05e",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/hound": {
-    "hash": "2fae35ecc896563c",
-    "lastmod": "2026-09-07"
+    "hash": "b04b3111ffa3366e",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/male-deathmoth": {
-    "hash": "b8dd27e3757270be",
-    "lastmod": "2026-09-07"
+    "hash": "f81f186ce92ff553",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/female-deathmoth": {
-    "hash": "0d06c57f4b0b3918",
-    "lastmod": "2026-09-08"
+    "hash": "dd7a3f0d4f92c348",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/partygoer": {
-    "hash": "a468ccc389ce1559",
-    "lastmod": "2026-09-07"
+    "hash": "07159f62919b0f96",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/scratcher": {
-    "hash": "ec7719e5f5f1566b",
-    "lastmod": "2026-09-07"
+    "hash": "bd2d0e0790798b4f",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/wretch": {
-    "hash": "bc98ca4e075223db",
-    "lastmod": "2026-09-07"
+    "hash": "68aba2ad0d5de2bf",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/mr-kitty": {
-    "hash": "f8e400d6d6746b72",
-    "lastmod": "2026-09-07"
+    "hash": "bd428437a523db1b",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/clump": {
-    "hash": "e79deffafa51de6b",
-    "lastmod": "2026-09-14"
+    "hash": "980323665af79977",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/animation": {
-    "hash": "ed91cc47e5a7aa66",
-    "lastmod": "2026-09-14"
+    "hash": "9703a34b718ab544",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/aranea-membri": {
-    "hash": "e13e9e36f3468be1",
-    "lastmod": "2026-09-14"
+    "hash": "ddaade816eaf3827",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/window": {
-    "hash": "8a55277c558cfde6",
-    "lastmod": "2026-09-14"
+    "hash": "f78038131fd0ded8",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/party-host": {
-    "hash": "0bf363248aff3344",
-    "lastmod": "2026-09-14"
+    "hash": "2db8f387ceb19c48",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/neighborhood-watch": {
-    "hash": "6c8b5d2bf3b284c1",
-    "lastmod": "2026-09-30"
+    "hash": "c6265021ac2a9f12",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/faceling": {
-    "hash": "b1704dbac7965f90",
-    "lastmod": "2026-09-30"
+    "hash": "4332fc875e0c9d04",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/entities/partypooper": {
-    "hash": "c63bd6f1133cb1cb",
-    "lastmod": "2026-09-30"
+    "hash": "65c7d287eca5d3c8",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/de/entities/snow-angel": {
+    "hash": "8e0a14376edf5d04",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/de/entities/strangler": {
+    "hash": "128862f1ad777cfc",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/wanderer": {
-    "hash": "ef7c281b40f2fad9",
-    "lastmod": "2026-09-07"
+    "hash": "5c7f3066c8cc3d65",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/bacteria": {
-    "hash": "0f26b10cf1619b25",
-    "lastmod": "2026-09-07"
+    "hash": "66ce6573e534dcbe",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/skin-stealer": {
-    "hash": "be9a2da46205005f",
-    "lastmod": "2026-09-07"
+    "hash": "31072fbeec8846dc",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/smiler": {
-    "hash": "0f5fa0457b05dfc5",
-    "lastmod": "2026-09-07"
+    "hash": "46d0d57c583452cc",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/hound": {
-    "hash": "ba74017a5f260a77",
-    "lastmod": "2026-09-07"
+    "hash": "5bb05bd376894cfb",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/male-deathmoth": {
-    "hash": "ec1e67930b2b04fd",
-    "lastmod": "2026-09-07"
+    "hash": "ad138675dcecfe9d",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/female-deathmoth": {
-    "hash": "7fa5d441f447e916",
-    "lastmod": "2026-09-08"
+    "hash": "27f5748e5521aab4",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/partygoer": {
-    "hash": "221a1942078f6217",
-    "lastmod": "2026-09-07"
+    "hash": "22501f2facf2c77e",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/scratcher": {
-    "hash": "48166737c1510d14",
-    "lastmod": "2026-09-07"
+    "hash": "913684ef54cd7317",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/wretch": {
-    "hash": "b472aad082a18646",
-    "lastmod": "2026-09-07"
+    "hash": "cf6c755abbdb4695",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/mr-kitty": {
-    "hash": "e72f228d4bd92f9f",
-    "lastmod": "2026-09-07"
+    "hash": "0864edd67a9f700f",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/clump": {
-    "hash": "c3815bf2873986e4",
-    "lastmod": "2026-09-14"
+    "hash": "5ed54a662bdf862d",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/animation": {
-    "hash": "57359af6d2191bc1",
-    "lastmod": "2026-09-14"
+    "hash": "68588f013ed07a23",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/aranea-membri": {
-    "hash": "ee8fe21ebc695396",
-    "lastmod": "2026-09-14"
+    "hash": "87949a81bfb2bb66",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/window": {
-    "hash": "9923ded566a0be37",
-    "lastmod": "2026-09-14"
+    "hash": "81d347673a0f4e1b",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/party-host": {
-    "hash": "5486d66b26de7b3f",
-    "lastmod": "2026-09-14"
+    "hash": "c7ee1422a027c121",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/neighborhood-watch": {
-    "hash": "514adba8762da754",
-    "lastmod": "2026-09-30"
+    "hash": "b8cc451812ac7a9a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/faceling": {
-    "hash": "c8ce361f66916136",
-    "lastmod": "2026-09-30"
+    "hash": "f5072956fb47529b",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/entities/partypooper": {
-    "hash": "1824a56d1efe4d2d",
-    "lastmod": "2026-09-30"
+    "hash": "d5da800a68f8349d",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/fr/entities/snow-angel": {
+    "hash": "2f9884625d8834a6",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/fr/entities/strangler": {
+    "hash": "1e89a8f681b59405",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/wanderer": {
-    "hash": "35a6d872f17a871a",
-    "lastmod": "2026-09-07"
+    "hash": "31284f08020d5c10",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/bacteria": {
-    "hash": "15b092b26fdf4859",
-    "lastmod": "2026-09-07"
+    "hash": "9f896f95cc29555b",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/skin-stealer": {
-    "hash": "132cf5ecc4316e12",
-    "lastmod": "2026-09-07"
+    "hash": "57d2e7b66a2ed0fb",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/smiler": {
-    "hash": "f861187d809d13a3",
-    "lastmod": "2026-09-07"
+    "hash": "cc2164a2471e18fa",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/hound": {
-    "hash": "3a93bd52844289fb",
-    "lastmod": "2026-09-07"
+    "hash": "2cffbacba002143a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/male-deathmoth": {
-    "hash": "a8a664334616cc8b",
-    "lastmod": "2026-09-07"
+    "hash": "61b24d295d033318",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/female-deathmoth": {
-    "hash": "9ec5d4287e2ce623",
-    "lastmod": "2026-09-08"
+    "hash": "2e0e2cf6d545575b",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/partygoer": {
-    "hash": "a1917ee73f0a48b5",
-    "lastmod": "2026-09-07"
+    "hash": "0610628e02855cc1",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/scratcher": {
-    "hash": "fecff83f194a4a8a",
-    "lastmod": "2026-09-07"
+    "hash": "6a20c298a3cd7b12",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/wretch": {
-    "hash": "68d6c762a615c442",
-    "lastmod": "2026-09-07"
+    "hash": "4ec43c7b6b9d3991",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/mr-kitty": {
-    "hash": "40cb5f380da9d399",
-    "lastmod": "2026-09-07"
+    "hash": "5aab919f2abd64cf",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/clump": {
-    "hash": "40fe330a0a1b1ca7",
-    "lastmod": "2026-09-14"
+    "hash": "0991e47571fe1596",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/animation": {
-    "hash": "6e858797a3e73da6",
-    "lastmod": "2026-09-14"
+    "hash": "20baaabadbad35d5",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/aranea-membri": {
-    "hash": "ae4d5c0c9f7edfe9",
-    "lastmod": "2026-09-14"
+    "hash": "8e21d73a363795f8",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/window": {
-    "hash": "cb292461dea89905",
-    "lastmod": "2026-09-14"
+    "hash": "53ba04439420fe48",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/party-host": {
-    "hash": "a530b0eed9b3f308",
-    "lastmod": "2026-09-14"
+    "hash": "cf62274159f51955",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/neighborhood-watch": {
-    "hash": "0361f6c4a16cd195",
-    "lastmod": "2026-09-30"
+    "hash": "23c7ae01f974bea8",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/faceling": {
-    "hash": "0945c0c8f6bcbb68",
-    "lastmod": "2026-09-30"
+    "hash": "71f6a61e3106b731",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/entities/partypooper": {
-    "hash": "bb90d6fc20e6c5a0",
-    "lastmod": "2026-09-30"
+    "hash": "203cced47d9dd8f0",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/es/entities/snow-angel": {
+    "hash": "474af2183163335e",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/es/entities/strangler": {
+    "hash": "1d0ea7cc367cd288",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/backrooms-games/inside-the-backrooms": {
     "hash": "f059893df1028eef",
@@ -513,611 +545,659 @@
   },
   "https://escapethebackrooms.org/levels/level-0-the-lobby-Walkthrough": {
     "hash": "6db2af839c1f9a89",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-1-the-habitable-zone-Walkthrough": {
     "hash": "ce92fc61df20ec59",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-2-pipe-dreams-Walkthrough": {
     "hash": "b73c5e4ed456c484",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-3-the-electrical-station-Walkthrough": {
     "hash": "30932408a39f91be",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-4-the-abandoned-office-Walkthrough": {
     "hash": "ff8cf5f00715ba07",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-5-terror-hotel-Walkthrough": {
     "hash": "cadd236ab87e881e",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-5-5-the-beverly-room-Walkthrough": {
     "hash": "4fcb6869e7bb794a",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-5-the-boiler-room-Walkthrough": {
     "hash": "00f0a2d91a020eeb",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-6-the-pipe-run-Walkthrough": {
     "hash": "01227a9e22edfccf",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-fun-the-party-rooms-Walkthrough": {
     "hash": "efb10ac2fc3c0a74",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/levels/escape-the-backrooms-afterparty-guide": {
+    "hash": "ba05f9f463a22498",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-37-the-poolrooms-Walkthrough": {
     "hash": "997d540398893717",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-run-for-your-life-walkthrough": {
     "hash": "22c0dc572a1b12a3",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-the-end-library-updated-guide": {
     "hash": "1dd92ab0f79b1b20",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-94-motion-walkthrough": {
     "hash": "27629c3e1f0f329a",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-6-lights-out-walkthrough": {
     "hash": "a657351254fa21d2",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-7-thalassophobia-walkthrough": {
     "hash": "f226c36fc8a0946c",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-8-cave-system-walkthrough": {
     "hash": "825af8cf172d4726",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-0-11-guide": {
-    "hash": "1cfad7012618f83d",
-    "lastmod": "2026-09-07"
+    "hash": "53dec532f7d9a35c",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-9-suburbs-and-lab-walkthrough": {
     "hash": "c09f63375f0086c6",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-10-the-fields-and-arcade-guide": {
     "hash": "db7da751b8f2eff4",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-3999-the-arcade-guide": {
     "hash": "942e80dda2e993bb",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-0-2-ancient-path-walkthrough": {
     "hash": "2f088ab5efdf58db",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-double-exclamation": {
     "hash": "43431877a39f5941",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-188-courtyard-walkthrough": {
     "hash": "6d29efca87032d4d",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/level-37-2-poolrooms-walkthrough": {
     "hash": "cffcd1a85044344d",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-fun-plus-guide": {
     "hash": "d4f54888af4d0307",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/levels/escape-the-backrooms-level-298-guide": {
+    "hash": "ac9813bc97db1d75",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/levels/escape-the-backrooms-level-b25-guide": {
+    "hash": "e13440500725dcc8",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-52-guide": {
     "hash": "4e3edb1015c6843f",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-55-1-guide": {
     "hash": "5fe467339c011d58",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-421-plastic-mariana-guide": {
-    "hash": "639cd675f750cc22",
-    "lastmod": "2026-09-07"
+    "hash": "96452e7f9d31916a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-b-unlock-guide": {
     "hash": "49ad6151d65c5f43",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-2-graffiti-guide": {
     "hash": "bf0da3d65a946be6",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-931-crazy-growth-guide": {
     "hash": "7ddbfc7e731d207a",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-363-secret-easter-egg-guide": {
     "hash": "bdcfe2147c8d9627",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-974-kittys-house-guide": {
     "hash": "950ed3ac76c7152c",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-922-spiral-stairs-fps-hack-guide": {
     "hash": "8be3e7943d49787a",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/levels/escape-the-backrooms-level-3999-true-ending-guide": {
     "hash": "4d73a82795476cdf",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-0-the-lobby-Walkthrough": {
     "hash": "ebd247f0e8157875",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-1-the-habitable-zone-Walkthrough": {
     "hash": "54ed3eb2551a901b",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-2-pipe-dreams-Walkthrough": {
     "hash": "e82660e31d881622",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-3-the-electrical-station-Walkthrough": {
     "hash": "f00637dbaffb4d9d",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-4-the-abandoned-office-Walkthrough": {
     "hash": "35f3931b57efef3d",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-5-terror-hotel-Walkthrough": {
     "hash": "8556448968a6514f",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-5-5-the-beverly-room-Walkthrough": {
     "hash": "32e4b5ac87afec6f",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-5-the-boiler-room-Walkthrough": {
     "hash": "d75d1727c2c2586d",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-6-the-pipe-run-Walkthrough": {
     "hash": "43b35ea575c64c2b",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-fun-the-party-rooms-Walkthrough": {
     "hash": "e698fb77e8102192",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/de/levels/escape-the-backrooms-afterparty-guide": {
+    "hash": "a9f9663b91bb7900",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-37-the-poolrooms-Walkthrough": {
     "hash": "e325aa53a2d83d88",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-run-for-your-life-walkthrough": {
     "hash": "2b67e8f1686817fc",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-the-end-library-updated-guide": {
     "hash": "2aaca3d40a9ca280",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-94-motion-walkthrough": {
     "hash": "a66335b36b148f5f",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-6-lights-out-walkthrough": {
     "hash": "8dc9b7303a7b9da2",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-7-thalassophobia-walkthrough": {
     "hash": "4e05dfa5befe5dc8",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-8-cave-system-walkthrough": {
     "hash": "11a13d1abdbc32e0",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-0-11-guide": {
-    "hash": "a9b43bbfe8a396b5",
-    "lastmod": "2026-09-07"
+    "hash": "b21b1485bd8768d8",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-9-suburbs-and-lab-walkthrough": {
     "hash": "b680f078d11fa2f4",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-10-die-felder-und-arcade-guide": {
     "hash": "64380a115a04971f",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-3999-die-arcade-guide": {
     "hash": "b7444edc48f2631e",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-0-2-ancient-path-walkthrough": {
     "hash": "9b0ff1ef43e80f39",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-double-exclamation": {
     "hash": "1a3734054e2244ff",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-188-courtyard-walkthrough": {
     "hash": "2e5b94b49917a6dd",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/level-37-2-poolrooms-walkthrough": {
     "hash": "cdbf96117be5332a",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-fun-plus-guide": {
     "hash": "8333a066cfc93394",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-298-guide": {
+    "hash": "9d2da138f2981734",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-b25-guide": {
+    "hash": "8c23d5d53b21d6c0",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-52-guide": {
     "hash": "a2b60219d892c14d",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-55-1-guide": {
     "hash": "be3c13453d62cada",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-421-plastic-mariana-guide": {
-    "hash": "5828d60a034940e2",
-    "lastmod": "2026-09-07"
+    "hash": "2007aaa4da9989d0",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-b-unlock-guide": {
     "hash": "723b5053895ea6f4",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-2-graffiti-guide": {
     "hash": "7a2fe0081e2d001f",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-931-crazy-growth-guide": {
     "hash": "8bbc2ff729af08f8",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-363-secret-easter-egg-guide": {
     "hash": "77b3df743be378bd",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-974-kittys-house-guide": {
     "hash": "ac97608a355f1beb",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-922-spiral-stairs-fps-hack-guide": {
     "hash": "0c31734a3683ff9e",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/levels/escape-the-backrooms-level-3999-true-ending-guide": {
     "hash": "a6ef76828bc307a0",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-0-the-lobby-Walkthrough": {
     "hash": "bbad1fb8705a37f3",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-1-the-habitable-zone-Walkthrough": {
     "hash": "5fd82af2eec507a4",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-2-pipe-dreams-Walkthrough": {
     "hash": "0f2f9ec4b5651863",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-3-the-electrical-station-Walkthrough": {
     "hash": "0d93fd281797e1dc",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-4-the-abandoned-office-Walkthrough": {
     "hash": "d5237e8d192ded39",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-5-terror-hotel-Walkthrough": {
     "hash": "330f65738562e2fc",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-5-5-the-beverly-room-Walkthrough": {
     "hash": "8bfb81a002f3242b",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-5-the-boiler-room-Walkthrough": {
     "hash": "a643ab854a1b82fb",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-6-the-pipe-run-Walkthrough": {
     "hash": "da910284908eeda9",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-fun-the-party-rooms-Walkthrough": {
     "hash": "77a432ba448ebef6",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-afterparty-guide": {
+    "hash": "7b8ff06e06260149",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-37-the-poolrooms-Walkthrough": {
     "hash": "4d5bf3bde8638da4",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-run-for-your-life-walkthrough": {
     "hash": "e102c913ab2452e9",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-the-end-library-updated-guide": {
-    "hash": "808b1bad0c00840a",
-    "lastmod": "2026-09-08"
+    "hash": "a40f963cd470ebac",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-94-motion-walkthrough": {
     "hash": "45babe3bb140e2b8",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-6-lights-out-walkthrough": {
     "hash": "f3f67112e24f356f",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-7-thalassophobia-walkthrough": {
     "hash": "bdd6331a316a79c3",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-8-cave-system-walkthrough": {
     "hash": "c599f057c7be98b6",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-0-11-guide": {
-    "hash": "6021e216de507468",
-    "lastmod": "2026-09-07"
+    "hash": "e825d8eb2a7b70da",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-9-suburbs-and-lab-walkthrough": {
     "hash": "1862aa7f546a440e",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/guide-niveau-10-les-champs-et-arcade": {
     "hash": "80a03d0876e35ae5",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/guide-niveau-3999-larcade": {
     "hash": "3a332a91762b420d",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-0-2-ancient-path-walkthrough": {
     "hash": "edf8a5f1d7e2314d",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-double-exclamation": {
     "hash": "bc8db646d3eb6c52",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-188-courtyard-walkthrough": {
     "hash": "7d5f9663fa020cfe",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/level-37-2-poolrooms-walkthrough": {
     "hash": "14f067cf4b0a7e68",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-fun-plus-guide": {
     "hash": "b008093ff107adaf",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-298-guide": {
+    "hash": "b072013badc7e659",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-b25-guide": {
+    "hash": "fd6ccf191ae512f6",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-52-guide": {
     "hash": "59502d43abe5d9e8",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-55-1-guide": {
     "hash": "5950dcd60c7adfd5",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-421-plastic-mariana-guide": {
-    "hash": "f9c8d9c76e7323f5",
-    "lastmod": "2026-09-07"
+    "hash": "6b53d47f21fb9369",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-b-unlock-guide": {
     "hash": "80f0dd960fbd37b4",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-2-graffiti-guide": {
     "hash": "b0ee565685c5922d",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-931-crazy-growth-guide": {
     "hash": "e3cc05aac2ae2058",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-363-secret-easter-egg-guide": {
     "hash": "6b5d51113b7b4053",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-974-kittys-house-guide": {
     "hash": "72a1c06a505b23b3",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-922-spiral-stairs-fps-hack-guide": {
     "hash": "7660d0f7707ffb2a",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/levels/escape-the-backrooms-level-3999-true-ending-guide": {
     "hash": "9990a61cffb3f560",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-0-the-lobby-Walkthrough": {
     "hash": "20dcce29463286b3",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-1-the-habitable-zone-Walkthrough": {
     "hash": "5105a0c9a6c9bb6e",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-2-pipe-dreams-Walkthrough": {
     "hash": "cdf471561d50c6a9",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-3-the-electrical-station-Walkthrough": {
     "hash": "cd7c5c8fd3e8e82c",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-4-the-abandoned-office-Walkthrough": {
     "hash": "dc871c77ba6bc34b",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-5-terror-hotel-Walkthrough": {
     "hash": "42f384948854819b",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-5-5-the-beverly-room-Walkthrough": {
     "hash": "85eea72d1e3d7ca2",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-5-the-boiler-room-Walkthrough": {
     "hash": "7d672d041815ee31",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-6-the-pipe-run-Walkthrough": {
     "hash": "92ae8246defb51b8",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-fun-the-party-rooms-Walkthrough": {
     "hash": "aece3c565c7cada8",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/es/levels/escape-the-backrooms-afterparty-guide": {
+    "hash": "7696505139ebb52d",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-37-the-poolrooms-Walkthrough": {
     "hash": "a38b884c0bd3bdc5",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-run-for-your-life-walkthrough": {
     "hash": "c4b024ba759716ec",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-the-end-library-updated-guide": {
     "hash": "08e3f2e80c2cc49b",
-    "lastmod": "2026-09-08"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-94-motion-walkthrough": {
     "hash": "53b33aa600aedd01",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-6-lights-out-walkthrough": {
     "hash": "8d648b75c1ed8287",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-7-thalassophobia-walkthrough": {
     "hash": "a64c82fd1ee1e5ee",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-8-cave-system-walkthrough": {
     "hash": "fffd0bf200f3e7b6",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-0-11-guide": {
-    "hash": "c577ac36a588b37e",
-    "lastmod": "2026-09-07"
+    "hash": "93acadfb7658e706",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-9-suburbs-and-lab-walkthrough": {
     "hash": "ff1db2e3d9169236",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-10-the-fields-and-arcade-guide": {
     "hash": "ebd0196a2635f142",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-3999-the-arcade-guide": {
     "hash": "a5f811f31685d82a",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-0-2-ancient-path-walkthrough": {
     "hash": "84ce7e9e11143660",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-double-exclamation": {
     "hash": "4a605ef8f7a08434",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-188-courtyard-walkthrough": {
     "hash": "11b92291b88a1c9f",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/level-37-2-poolrooms-walkthrough": {
     "hash": "83c4bdcf7d4a9daa",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-fun-plus-guide": {
     "hash": "bc4a56aa33c0fad3",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-298-guide": {
+    "hash": "5c96e9f7075bf9d5",
+    "lastmod": "2026-12-30"
+  },
+  "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-b25-guide": {
+    "hash": "95353c2d4fe8725f",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-52-guide": {
     "hash": "33ee890de6b8d2c5",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-55-1-guide": {
     "hash": "2d8485eba45d75cd",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-421-plastic-mariana-guide": {
-    "hash": "3b44d151fc081ae7",
-    "lastmod": "2026-09-07"
+    "hash": "574f9a44799944d1",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-b-unlock-guide": {
     "hash": "9466ed3f91ef0bfb",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-2-graffiti-guide": {
     "hash": "cb5f2bdd35039ca3",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-931-crazy-growth-guide": {
     "hash": "c6ad544817234447",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-363-secret-easter-egg-guide": {
     "hash": "d7697f43030c568c",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-974-kittys-house-guide": {
     "hash": "bd9717aa522d8006",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-922-spiral-stairs-fps-hack-guide": {
     "hash": "f80993e31decd09c",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/levels/escape-the-backrooms-level-3999-true-ending-guide": {
     "hash": "a2cf323fed94a9ee",
-    "lastmod": "2026-09-07"
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/maps-keys/level-0-map": {
-    "hash": "87cf2d0bcdee2143",
-    "lastmod": "2026-09-08"
+    "hash": "4726301d4eef98d0",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/maps-keys/level-1-floor-1-map": {
-    "hash": "226b096971f27c85",
-    "lastmod": "2026-09-08"
+    "hash": "67fc2c45ed5b64bd",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/maps-keys/level-1-floor-3-map": {
-    "hash": "a2522e705f8ad11e",
-    "lastmod": "2026-09-08"
+    "hash": "1803f49c8388db72",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/maps-keys/level-2-map": {
-    "hash": "de31981cc96417b1",
-    "lastmod": "2026-09-08"
+    "hash": "2f3be34fbcbc08a2",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/maps-keys/level-37-map": {
-    "hash": "27aa27def27c2bc7",
-    "lastmod": "2026-09-08"
+    "hash": "576c68b551403d97",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/maps-keys/level-3-map": {
-    "hash": "3d15e56ece8f86cf",
-    "lastmod": "2026-09-08"
+    "hash": "340fcb136ea7ce58",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/maps-keys/level-4-map": {
-    "hash": "121c7161ca6b7b51",
-    "lastmod": "2026-09-08"
+    "hash": "60129d5f779e2911",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/maps-keys/level-9-map": {
-    "hash": "40286ed6201827ec",
-    "lastmod": "2026-09-08"
+    "hash": "8418ee1bb264c47a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/maps-keys/level-5-terror-hotel-map": {
     "hash": "6f38d09264349246",
@@ -1128,76 +1208,76 @@
     "lastmod": "2026-09-08"
   },
   "https://escapethebackrooms.org/de/maps-keys/level-0-map": {
-    "hash": "d8dc21770bbf8328",
-    "lastmod": "2026-09-08"
+    "hash": "c592645e04a3e5bf",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/maps-keys/level-1-floor-1-map": {
-    "hash": "addbce37571a73af",
-    "lastmod": "2026-09-08"
+    "hash": "02247892c0486a2c",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/maps-keys/level-1-floor-3-map": {
-    "hash": "775ae5cafbba81b5",
-    "lastmod": "2026-09-08"
+    "hash": "55881eea7f1ca4db",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/maps-keys/level-2-map": {
-    "hash": "5fb8157443b71601",
-    "lastmod": "2026-09-08"
+    "hash": "a2723ef1a84efa49",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/maps-keys/level-37-map": {
-    "hash": "55e43458170eed5a",
-    "lastmod": "2026-09-08"
+    "hash": "7294f4a4f306c14a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/maps-keys/level-3-map": {
-    "hash": "e4fe9cd3e4181a3d",
-    "lastmod": "2026-09-08"
+    "hash": "54ccccb5c4ffbb97",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/maps-keys/level-4-map": {
-    "hash": "8a8752752f111823",
-    "lastmod": "2026-09-08"
+    "hash": "990c0c2af174eb8e",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/maps-keys/level-9-map": {
-    "hash": "df6817748067f5a4",
-    "lastmod": "2026-09-08"
+    "hash": "b7a5cba552f075cd",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/maps-keys/level-5-terror-hotel-map": {
-    "hash": "6595b3a972acd46e",
-    "lastmod": "2026-09-08"
+    "hash": "64f7ae0746b80d87",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/de/maps-keys/the-end-map": {
     "hash": "7a4f85f58c088d44",
     "lastmod": "2026-09-08"
   },
   "https://escapethebackrooms.org/fr/maps-keys/level-0-map": {
-    "hash": "33ce2c55b6a24c68",
-    "lastmod": "2026-09-08"
+    "hash": "5090628191df159d",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/maps-keys/level-1-floor-1-map": {
-    "hash": "919546181025d424",
-    "lastmod": "2026-09-08"
+    "hash": "04ad5fdc06ba82da",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/maps-keys/level-1-floor-3-map": {
-    "hash": "4fcba9f419270a9f",
-    "lastmod": "2026-09-08"
+    "hash": "7e1bcef37ce681f3",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/maps-keys/level-2-map": {
-    "hash": "b8ac83d2b95bed8e",
-    "lastmod": "2026-09-08"
+    "hash": "e566c9fdb3d1bf69",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/maps-keys/level-37-map": {
-    "hash": "1af74e1b16fd4266",
-    "lastmod": "2026-09-08"
+    "hash": "c8e48dd217d2f86e",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/maps-keys/level-3-map": {
-    "hash": "814686e8161c4e0a",
-    "lastmod": "2026-09-08"
+    "hash": "c91cc0d04c9beed1",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/maps-keys/level-4-map": {
-    "hash": "7629ab3c9c3fc67a",
-    "lastmod": "2026-09-08"
+    "hash": "cd5590dbd7d6ed97",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/maps-keys/level-9-map": {
-    "hash": "f7f014b1c2bfb238",
-    "lastmod": "2026-09-08"
+    "hash": "b5e6e492e2619fbe",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/fr/maps-keys/level-5-terror-hotel-map": {
     "hash": "2a949c4498b7abd3",
@@ -1208,36 +1288,36 @@
     "lastmod": "2026-09-08"
   },
   "https://escapethebackrooms.org/es/maps-keys/level-0-map": {
-    "hash": "2aeeb8d475e02d26",
-    "lastmod": "2026-09-08"
+    "hash": "c2cc808fb416216b",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/maps-keys/level-1-floor-1-map": {
-    "hash": "3dfc0b851e424ebc",
-    "lastmod": "2026-09-08"
+    "hash": "f67b49811214904f",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/maps-keys/level-1-floor-3-map": {
-    "hash": "588877f4cddb507a",
-    "lastmod": "2026-09-08"
+    "hash": "7cdc2dbcae163468",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/maps-keys/level-2-map": {
-    "hash": "286e48819b6620d6",
-    "lastmod": "2026-09-08"
+    "hash": "f8021ee411555a2a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/maps-keys/level-37-map": {
-    "hash": "31a4f9da0a53d11a",
-    "lastmod": "2026-09-08"
+    "hash": "7e8614e09c9db6a7",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/maps-keys/level-3-map": {
-    "hash": "72cf98321c2be2f2",
-    "lastmod": "2026-09-08"
+    "hash": "39f25e50e9efc99f",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/maps-keys/level-4-map": {
-    "hash": "a1a1f215feb1dfb3",
-    "lastmod": "2026-09-08"
+    "hash": "20c0e3a05574001a",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/maps-keys/level-9-map": {
-    "hash": "b994dac5baf2cb31",
-    "lastmod": "2026-09-08"
+    "hash": "133fecb37ee92af5",
+    "lastmod": "2026-12-30"
   },
   "https://escapethebackrooms.org/es/maps-keys/level-5-terror-hotel-map": {
     "hash": "8877f67565ae4d4e",

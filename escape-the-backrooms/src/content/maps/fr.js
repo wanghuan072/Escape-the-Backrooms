@@ -11,7 +11,7 @@ export default [
         "tags": ["Navigation", "Spawn Points", "Keys"],
         "isHome": true,
         "seo": {
-            "title": "Guide de la carte du Niveau 0 : Points d'apparition, échelle et sorties - Escape the Backrooms",
+            "title": "Escape the Backrooms · Niveau 0 — Carte – Échelle et sorties",
             "description": "Guide complet de la carte du Niveau 0. Trouvez tous les points d'apparition, localisez l'échelle pour obtenir la clé, déverrouillez la porte, naviguez à travers les fosses et trouvez les sorties vers le Niveau 1, le Niveau 0.11 et le Hub.",
             "keywords": "Level 0, map, spawn points, ladder, key, door, pitfalls, vent, exit, Level 1, Level 0.11, The Hub, Bacteria, Walkthrough"
         },
@@ -115,7 +115,7 @@ export default [
         "tags": ["Keys", "Wardrobes", "Section II"],
         "isHome": true,
         "seo": {
-            "title": "Guide de la carte du Niveau 1 Étage 1 : Salle des voitures et ascenseur à code couleur - Escape the Backrooms",
+            "title": "Escape the Backrooms · Niveau 1 Étage 1 — Carte – Couleurs des voitures",
             "description": "Guide complet de la carte pour le Niveau 1 Étage 1 (La Zone Habitable). Trouvez la salle des voitures avec les voitures colorées, entrez le code couleur dans l'ascenseur et naviguez vers d'autres étages.",
             "keywords": "Level 1, Floor 1, The Habitable Zone, map, Car Room, color code, elevator, colored cars, entrance, Walkthrough"
         },
@@ -175,7 +175,7 @@ export default [
         "tags": ["Keys", "Keyholes"],
         "isHome": true,
         "seo": {
-            "title": "Guide de la carte du Niveau 1 Étage 3 : Sorties d'ascenseur et navigation - Escape the Backrooms",
+            "title": "Escape the Backrooms · Niveau 1 Étage 3 — Carte – Ascenseurs",
             "description": "Guide complet de la carte pour le Niveau 1 Étage 3 (La Zone Habitable). Naviguez entre les sorties d'ascenseur pour les différents étages, utilisez la rampe descendante et trouvez le point d'apparition de l'entrée sombre.",
             "keywords": "Level 1, Floor 3, The Habitable Zone, map, elevator exits, first floor exit, second floor exit, third floor exit, downward ramp, darkness entrance, spawn, Walkthrough"
         },
@@ -242,7 +242,7 @@ export default [
         "tags": ["Navigation", "Pipe Dreams"],
         "isHome": false,
         "seo": {
-            "title": "Guide de la carte du Niveau 2 Pipe Dreams : Entrées vers le Niveau 3 et Level Fun - Escape the Backrooms",
+            "title": "Escape the Backrooms · Niveau 2 — Carte – Embranchements",
             "description": "Guide complet de la carte pour le Niveau 2 Pipe Dreams. Naviguez dans le tunnel de maintenance, trouvez l'entrée du Niveau 3 (Station Électrique) et l'entrée de Level Fun, et évitez les dangers liés à la vapeur.",
             "keywords": "Level 2, Pipe Dreams, map, Level 3 entrance, Electrical Station, Level Fun entrance, maintenance tunnel, steam hazard, navigation, Walkthrough"
         },
@@ -293,7 +293,7 @@ export default [
         "tags": ["The Poolrooms", "Dark-Tiled Rooms", "Hydrolitis Plague"],
         "isHome": false,
         "seo": {
-            "title": "Guide de la carte du Niveau 37 The Poolrooms : Salles aux Carreaux Sombres et Points d'Apparition - Escape the Backrooms",
+            "title": "Escape the Backrooms · Niveau 37 — Carte – Carreaux sombres",
             "description": "Guide complet de la carte pour le Niveau 37 The Poolrooms. Naviguez entre les points d'apparition, évitez les Salles aux Carreaux Sombres avec la Peste Hydrolitis, trouvez l'entrée du Niveau ! et la Porte du Hub, et évitez la Zone d'Eau Chaude.",
             "keywords": "Level 37, The Poolrooms, map, Dark-Tiled Rooms, Hydrolitis Plague, spawn points, Level !, The Hub Door, Hot Water Zone, sanity restoration, Walkthrough"
         },
@@ -400,7 +400,7 @@ export default [
         "tags": ["Electrical Station", "Breakers", "Hounds", "Zones"],
         "isHome": false,
         "seo": {
-            "title": "Guide de la carte du Niveau 3 Station Électrique : Disjoncteurs, Zones et Hounds - Escape the Backrooms",
+            "title": "Escape the Backrooms · Niveau 3 — Carte – Disjoncteurs et Hounds",
             "description": "Guide complet de la carte pour le Niveau 3 Station Électrique. Naviguez à travers la sous-station Est, la sous-station Ouest et les zones de générateurs. Trouvez et activez tous les disjoncteurs, évitez les Hounds et résolvez les énigmes des boîtes à fusibles pour déverrouiller la sortie.",
             "keywords": "Level 3, Electrical Station, map, breakers, East Substation, West Substation, Generator, Hound, fuse box, Triway, Colored Wires, electric puddle, Walkthrough"
         },
@@ -501,7 +501,7 @@ export default [
         "tags": ["Abandoned Office", "Vending Machines", "CCTV", "Windows"],
         "isHome": false,
         "seo": {
-            "title": "Guide de la carte du Niveau 4 Abandoned Office : Énigmes des Distributeurs et Vidéosurveillance - Escape the Backrooms",
+            "title": "Escape the Backrooms · Niveau 4 — Carte – Distributeurs et caméras",
             "description": "Guide complet de la carte pour le Niveau 4 Abandoned Office. Résolvez les énigmes de comptage des distributeurs, contournez les caméras sans être repéré, évitez les entités Windows et atteignez le Niveau 5.",
             "keywords": "Level 4, Abandoned Office, map, vending machine, CCTV, security camera, Windows entity, counting puzzle, crowbar, Walkthrough"
         },
@@ -615,7 +615,7 @@ export default [
         "tags": ["The Suburbs", "Safe Houses", "Unsafe Houses", "Wretch"],
         "isHome": false,
         "seo": {
-            "title": "Guide de la carte du Niveau 9 The Suburbs : Maisons Sûres, Ordinateurs et Wretches - Escape the Backrooms",
+            "title": "Escape the Backrooms · Niveau 9 — Carte – Maisons et terminaux",
             "description": "Guide complet de la carte pour le Niveau 9 The Suburbs. Naviguez entre maisons sûres et dangereuses, activez les ordinateurs, évitez les Wretches, récupérez la carte d'administrateur et débloquez le Niveau 10.",
             "keywords": "Level 9, The Suburbs, map, Safe Houses, Unsafe Houses, computers, Wretch, Administrator Card, Abandoned Outpost, Level 10, The Hub, Walkthrough"
         },

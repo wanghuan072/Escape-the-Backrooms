@@ -6,7 +6,7 @@ export default {
       "keywords": "Escape the Backrooms, Wiki, Mapas, Tutorial, Guías de niveles, Steam, Códigos de ascensor, Entidades, Soluciones de rompecabezas, Guía de estrategia"
     },
     "levels": {
-      "title": "Escape the Backrooms: Lista y guía de todos los niveles (v1.0)",
+      "title": "Escape the Backrooms: Lista y guía de todos los niveles",
       "description": "Niveles Escape the Backrooms, lista de todos los niveles, directorio de recorridos, guía de capítulos, mapa de nivel 0, nivel 974, nivel 3999, guía de Steam",
       "keywords": "Niveles Escape the Backrooms, guía de niveles, tutorial, nivel 0, nivel 1, tutorial de niveles, guía de supervivencia"
     },
@@ -17,7 +17,7 @@ export default {
     },
     "maps": {
       "title": "Escape the Backrooms Mapas y ubicaciones clave (alta resolución)",
-      "description": "Accede a mapas de alta resolución para Escape the Backrooms. Encuentra ubicaciones precisas para llaves, piezas de escaleras, códigos de ascensores y salidas en los mapas disponibles (v1.0).",
+      "description": "Accede a mapas de alta resolución para Escape the Backrooms. Encuentra ubicaciones precisas para llaves, piezas de escaleras, códigos de ascensores y salidas en los mapas disponibles.",
       "keywords": "Mapas Escape the Backrooms, mapas de nivel, ubicaciones clave, puntos de aparición, mapa de nivel 0, mapa de nivel 1, ubicaciones de escalera"
     },
     "codes": {
@@ -63,29 +63,29 @@ export default {
   },
   "homePage": {
     "hero": {
-      "badgeNew": "Actualización v1.4",
+      "badgeNew": "Actualización Afterparty",
       "badgeSteam": "Edición de Steam",
       "title": "Escape the Backrooms: niveles, mapas, códigos y tutoriales",
-      "description": "Nuestras 36 guías publicadas de Escape the Backrooms reúnen rutas, mapas, códigos, notas sobre entidades y soluciones de acertijos. La ruta principal y las zonas ocultas se cuentan por separado para que el directorio coincida con el contenido realmente disponible.",
+      "description": "Nuestras 39 guías publicadas de Escape the Backrooms reúnen rutas, mapas, códigos, notas sobre entidades y soluciones de acertijos. La ruta principal y las zonas ocultas se cuentan por separado para que el directorio coincida con el contenido realmente disponible.",
       "feature01": "Tutoriales de nivel completos",
       "feature02": "Mapas de alta resolución y llaves",
       "feature03": "Base de datos de entidades",
       "feature04": "Códigos de ascensor, códigos de puertas y contraseñas de computadora",
-      "stat01Number": "36",
+      "stat01Number": "39",
       "stat01Text": "Guías de niveles publicadas",
-      "stat02Number": "29",
+      "stat02Number": "31",
       "stat02Text": "Guías de la ruta principal",
       "stat03Number": "11",
       "stat03Text": "Guías de entidades detalladas",
       "button01": "Explorar todos los niveles",
       "button02": "Códigos y soluciones",
       "latestLabel": "Actualización del sitio",
-      "latestDate": "Septiembre de 2026",
-      "latestImageAlt": "Entrada de Bruce's Discovery Center en Escape the Backrooms, nivel 421: Plastic Mariana",
+      "latestDate": "diciembre de 2026",
+      "latestImageAlt": 'Máquinas recreativas de Afterparty',
       "latestSource": "Frontline Pathfinder",
-      "latestTitle": "Guía más reciente: Nivel 421 — Plastic Mariana",
-      "latestSummary": "Actualización del sitio: septiembre de 2026 · Frontline Pathfinder",
-      "latestAria": "Actualización del sitio de septiembre de 2026"
+      "latestTitle": "Guía más reciente: Afterparty",
+      "latestSummary": "Actualización del sitio: diciembre de 2026 · Frontline Pathfinder",
+      "latestAria": "Actualización del sitio de diciembre de 2026"
     },
     "featuredLevels": {
       "label": "Destacado",
@@ -115,7 +115,7 @@ export default {
       "card01Item02Label": "Editor:",
       "card01Item02Value": "Secret Mode",
       "card01Item03Label": "Lanzamiento:",
-      "card01Item03Value": "v1.0 (23 de octubre de 2024)",
+      "card01Item03Value": "v1.0 (23 de octubre de 2025)",
       "card01Item04Label": "Plataforma:",
       "card01Item04Value": "Steam",
       "card01Item05Label": "Jugadores:",
@@ -149,11 +149,11 @@ export default {
       "label": "Acerca de",
       "title": "Sobre nosotros",
       "subtitle": "Tu guía completa para escapar de los Backrooms",
-      "text01": "Bienvenido a nuestra guía práctica de <strong>Escape the Backrooms</strong>, la aventura de terror en primera persona desarrollada por Fancy Games y publicada por Secret Mode. Este wiki de fans publica actualmente 36 guías que cubren la ruta principal, zonas opcionales y niveles ocultos.",
-      "text02": "Nuestras guías de Escape the Backrooms cubren la versión de Steam (lanzamiento completo v1.0), con tutoriales detallados para cada nivel, desde el Nivel 0 (El vestíbulo) hasta el Nivel 3999 (El verdadero final). Cada guía incluye objetivos, entidades, objetos, entradas, salidas e instrucciones paso a paso para avanzar en Escape the Backrooms.",
+      "text01": "Bienvenido a nuestra guía práctica de <strong>Escape the Backrooms</strong>, la aventura de terror en primera persona desarrollada por Fancy Games y publicada por Secret Mode. Este wiki de fans publica actualmente 39 guías que cubren la ruta principal, zonas opcionales y niveles ocultos.",
+      "text02": 'Consulta las rutas de Steam de Afterparty, Winter Playpark y Furniture Store. Marca los objetivos conforme avances en la partida.',
       "text03": "Además de las guías de niveles, mantenemos mapas de navegación de alta resolución, una colección creciente de expedientes de entidades probados en partida y una referencia práctica para los códigos de ascensores, puertas y ordenadores cubiertos por nuestras rutas actuales.",
       "highlight01Title": "Tutoriales de nivel",
-      "highlight01Text": "36 guías publicadas con objetivos, encuentros con entidades y rutas de salida comprobadas.",
+      "highlight01Text": "39 guías publicadas con objetivos, encuentros con entidades y rutas de salida comprobadas.",
       "highlight02Title": "Mapas de navegación",
       "highlight02Text": "Mapas de alta resolución con puntos de aparición, ubicaciones clave y rutas de navegación.",
       "highlight03Title": "Ubicaciones clave",
@@ -172,7 +172,7 @@ export default {
       "item01Question": "¿Qué es Escape the Backrooms?",
       "item01Answer": "<strong>Escape the Backrooms</strong> es una aventura de terror en primera persona desarrollada por Fancy Games y publicada por Secret Mode. La ruta recorre niveles principales, zonas opcionales, salas ocultas y transiciones con entidades y acertijos diferentes. Se puede jugar en solitario o en cooperativo con hasta cuatro jugadores.",
       "item02Question": "¿Cuántos niveles hay en el juego?",
-      "item02Answer": "Este sitio publica actualmente 36 guías de niveles: 29 para la ruta principal y 7 para contenido oculto u opcional. Esa es la cantidad de guías del sitio, no una afirmación de que el juego tenga 36 nombres de nivel oficiales. Algunas rutas y subzonas se documentan por separado para que sea más fácil encontrar el tramo exacto.",
+      "item02Answer": "Este sitio publica actualmente 39 guías de niveles: 31 para la ruta principal y 8 para contenido oculto u opcional. Esa es la cantidad de guías del sitio, no una afirmación de que el juego tenga 39 nombres de nivel oficiales. Algunas rutas y subzonas se documentan por separado para que sea más fácil encontrar el tramo exacto.",
       "item03Question": "¿Dónde puedo encontrar mapas para niveles específicos?",
       "item03Answer": "Puedes encontrar mapas de navegación detallados en nuestra sección <strong>Mapas y llaves</strong>. Cada mapa de Escape the Backrooms incluye puntos de aparición, ubicaciones de llaves y rutas de salida. Los mapas están organizados por nivel e incluyen marcadores visuales para ayudarte a orientarte.",
       "item04Question": "¿Cómo encuentro las llaves en cada nivel?",
@@ -186,7 +186,7 @@ export default {
       "item08Question": "¿Cómo navego entre niveles?",
       "item08Answer": "Cada nivel Escape the Backrooms tiene entradas y salidas específicas. Nuestras guías de niveles Escape the Backrooms detallan todas las entradas y salidas posibles para cada nivel. Se puede acceder a algunos niveles de Escape the Backrooms desde varios niveles anteriores, mientras que otros tienen un solo punto de entrada. La progresión de Escape the Backrooms es generalmente lineal, pero algunos niveles ofrecen rutas o atajos alternativos.",
       "item09Question": "¿Puedo jugar este juego con amigos?",
-      "item09Answer": "¡Sí! Escape the Backrooms admite modo multijugador cooperativo para hasta 4 jugadores. Puedes jugar Escape the Backrooms con amigos para facilitar la navegación, compartir recursos y ayudarse mutuamente a completar los objetivos de Escape the Backrooms. Sin embargo, Escape the Backrooms también se puede completar en solitario si prefieres una experiencia más desafiante.",
+      "item09Answer": "Puedes jugar en solitario o con hasta tres amigos. Si aparece «Lobby is Full» al usar un código y queda sitio, comprobad que todos tenéis la actualización Afterparty. Corrige ese aviso erróneo.",
       "item10Question": "¿Qué debo hacer si me quedo atascado en un nivel?",
       "item10Answer": "Si te quedas atascado en Escape the Backrooms, consulta nuestras guías detalladas de niveles con instrucciones paso a paso, objetivos y rutas de salida. También puedes revisar los mapas para entender el diseño del nivel, la sección de códigos si necesitas una contraseña o la base de datos de entidades si tienes problemas para evitarlas."
     }
@@ -200,7 +200,7 @@ export default {
   "levelsPage": {
     "hero": {
       "title": "Escape the Backrooms: Lista de todos los niveles y tutoriales",
-      "subtitle": "Navegue por el directorio completo de niveles Escape the Backrooms. Explore todas las guías de niveles de Escape the Backrooms organizadas por capítulos, incluida la nueva actualización v1.0, los niveles secretos de Escape the Backrooms y los finales. Seleccione cualquier nivel de Escape the Backrooms para ver mapas, códigos y datos de entidades."
+      "subtitle": "Navegue por el directorio completo de niveles Escape the Backrooms. Explore todas las guías de niveles de Escape the Backrooms organizadas por capítulos, incluida la nueva actualización Afterparty, los niveles secretos de Escape the Backrooms y los finales. Seleccione cualquier nivel de Escape the Backrooms para ver mapas, códigos y datos de entidades."
     },
     "sidebar": {
       "title": "Escape the Backrooms Categorías de nivel"

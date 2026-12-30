@@ -265,10 +265,16 @@ async function main() {
         addError(`levels.${locale}[${level.id}]`, 'missing or invalid page-level updated date')
       }
     })
-    const videoIds = retainedLevels.map((level) => level.detailsHtml.match(/youtube\.com\/embed\/([A-Za-z0-9_-]+)/)?.[1])
+    const illustrated = retainedLevels.filter(level => [38, 39, 40].includes(level.id))
+    if (illustrated.length !== 3) addError(locale, 'Missing Afterparty update guides')
+    for (const level of illustrated) {
+      if (!level.detailsHtml.includes('route-sheet') || !level.detailsHtml.includes('<figure>')) addError(level.addressBar, 'Missing illustrated checklist')
+    }
+    const videoLevels = retainedLevels.filter(level => !illustrated.includes(level))
+    const videoIds = videoLevels.map((level) => level.detailsHtml.match(/youtube\.com\/embed\/([A-Za-z0-9_-]+)/)?.[1])
     videoIds.forEach((videoId, index) => {
-      if (!videoId) addError(`levels.${locale}[${retainedLevels[index].id}]`, 'YouTube embed is missing')
-      else if (!metadataById.has(videoId)) addError(`levels.${locale}[${retainedLevels[index].id}]`, `unknown YouTube video ${videoId}`)
+      if (!videoId) addError(`levels.${locale}[${videoLevels[index].id}]`, 'YouTube embed is missing')
+      else if (!metadataById.has(videoId)) addError(`levels.${locale}[${videoLevels[index].id}]`, `unknown YouTube video ${videoId}`)
     })
     if (new Set(videoIds.filter(Boolean)).size !== 36) addError(`levels.${locale}`, 'retained level pages do not map to 36 unique videos')
   }

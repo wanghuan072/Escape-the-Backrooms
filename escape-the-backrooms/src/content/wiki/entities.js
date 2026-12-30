@@ -407,4 +407,60 @@ export default [
       firstAppearsIn: 'Level 52',
     },
   },
+  {
+    "id": 20,
+    "title": "Snow Angel",
+    "species": "Invisible hunter",
+    "firstAppearsIn": "Level 298",
+    "imageAlt": "Snow Angel · Level 298",
+    "description": "Read the tracks in Winter Playpark, time your snowball and get seven plushies back to the fire without walking into a second ambush.",
+    "dangerLevel": "Dangerous",
+    "seo": {
+      "title": "Snow Angel - Escape the Backrooms Entity",
+      "description": "Read the tracks in Winter Playpark, time your snowball and get seven plushies back to the fire without walking into a second ambush.",
+      "keywords": "Snow Angel, Level 298, Invisible hunter, Escape the Backrooms, Winter Playpark"
+    },
+    "tags": [
+      "Level 298",
+      "Invisible hunter",
+      "Snow Angel"
+    ],
+    "addressBar": "snow-angel",
+    "imageUrl": "/images/entities/snow-angel.webp",
+    "dangerClass": "danger-extreme",
+    "isHome": false,
+    "entityInfo": {
+      "name": "Snow Angel",
+      "species": "Invisible hunter",
+      "firstAppearsIn": "Level 298"
+    }
+  },
+  {
+    "id": 21,
+    "title": "Strangler",
+    "species": "Showroom pursuer",
+    "firstAppearsIn": "Level B25",
+    "imageAlt": "Strangler · Level B25",
+    "description": "Break sight with the Strangler in B25, retrieve the hallway totem and cross the furniture store safely with the frequency detector.",
+    "dangerLevel": "Dangerous",
+    "seo": {
+      "title": "Strangler - Escape the Backrooms Entity",
+      "description": "Break sight with the Strangler in B25, retrieve the hallway totem and cross the furniture store safely with the frequency detector.",
+      "keywords": "Strangler, Level B25, Showroom pursuer, Escape the Backrooms, KOKO"
+    },
+    "tags": [
+      "Level B25",
+      "Showroom pursuer",
+      "Strangler"
+    ],
+    "addressBar": "strangler",
+    "imageUrl": "/images/entities/strangler.webp",
+    "dangerClass": "danger-extreme",
+    "isHome": false,
+    "entityInfo": {
+      "name": "Strangler",
+      "species": "Showroom pursuer",
+      "firstAppearsIn": "Level B25"
+    }
+  },
 ]

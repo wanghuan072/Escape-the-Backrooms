@@ -62,6 +62,12 @@ export const localizedRouteMap = {
     "fr": "/fr/levels/level-fun-the-party-rooms-Walkthrough",
     "es": "/es/levels/level-fun-the-party-rooms-Walkthrough"
   },
+  "/levels/escape-the-backrooms-afterparty-guide": {
+    "en": "/levels/escape-the-backrooms-afterparty-guide",
+    "de": "/de/levels/escape-the-backrooms-afterparty-guide",
+    "fr": "/fr/levels/escape-the-backrooms-afterparty-guide",
+    "es": "/es/levels/escape-the-backrooms-afterparty-guide"
+  },
   "/levels/level-37-the-poolrooms-Walkthrough": {
     "en": "/levels/level-37-the-poolrooms-Walkthrough",
     "de": "/de/levels/level-37-the-poolrooms-Walkthrough",
@@ -157,6 +163,18 @@ export const localizedRouteMap = {
     "de": "/de/levels/escape-the-backrooms-level-fun-plus-guide",
     "fr": "/fr/levels/escape-the-backrooms-level-fun-plus-guide",
     "es": "/es/levels/escape-the-backrooms-level-fun-plus-guide"
+  },
+  "/levels/escape-the-backrooms-level-298-guide": {
+    "en": "/levels/escape-the-backrooms-level-298-guide",
+    "de": "/de/levels/escape-the-backrooms-level-298-guide",
+    "fr": "/fr/levels/escape-the-backrooms-level-298-guide",
+    "es": "/es/levels/escape-the-backrooms-level-298-guide"
+  },
+  "/levels/escape-the-backrooms-level-b25-guide": {
+    "en": "/levels/escape-the-backrooms-level-b25-guide",
+    "de": "/de/levels/escape-the-backrooms-level-b25-guide",
+    "fr": "/fr/levels/escape-the-backrooms-level-b25-guide",
+    "es": "/es/levels/escape-the-backrooms-level-b25-guide"
   },
   "/levels/escape-the-backrooms-level-52-guide": {
     "en": "/levels/escape-the-backrooms-level-52-guide",
@@ -278,6 +296,12 @@ export const localizedRouteMap = {
     "fr": "/fr/levels/level-fun-the-party-rooms-Walkthrough",
     "es": "/es/levels/level-fun-the-party-rooms-Walkthrough"
   },
+  "/de/levels/escape-the-backrooms-afterparty-guide": {
+    "en": "/levels/escape-the-backrooms-afterparty-guide",
+    "de": "/de/levels/escape-the-backrooms-afterparty-guide",
+    "fr": "/fr/levels/escape-the-backrooms-afterparty-guide",
+    "es": "/es/levels/escape-the-backrooms-afterparty-guide"
+  },
   "/de/levels/level-37-the-poolrooms-Walkthrough": {
     "en": "/levels/level-37-the-poolrooms-Walkthrough",
     "de": "/de/levels/level-37-the-poolrooms-Walkthrough",
@@ -373,6 +397,18 @@ export const localizedRouteMap = {
     "de": "/de/levels/escape-the-backrooms-level-fun-plus-guide",
     "fr": "/fr/levels/escape-the-backrooms-level-fun-plus-guide",
     "es": "/es/levels/escape-the-backrooms-level-fun-plus-guide"
+  },
+  "/de/levels/escape-the-backrooms-level-298-guide": {
+    "en": "/levels/escape-the-backrooms-level-298-guide",
+    "de": "/de/levels/escape-the-backrooms-level-298-guide",
+    "fr": "/fr/levels/escape-the-backrooms-level-298-guide",
+    "es": "/es/levels/escape-the-backrooms-level-298-guide"
+  },
+  "/de/levels/escape-the-backrooms-level-b25-guide": {
+    "en": "/levels/escape-the-backrooms-level-b25-guide",
+    "de": "/de/levels/escape-the-backrooms-level-b25-guide",
+    "fr": "/fr/levels/escape-the-backrooms-level-b25-guide",
+    "es": "/es/levels/escape-the-backrooms-level-b25-guide"
   },
   "/de/levels/escape-the-backrooms-level-52-guide": {
     "en": "/levels/escape-the-backrooms-level-52-guide",
@@ -494,6 +530,12 @@ export const localizedRouteMap = {
     "fr": "/fr/levels/level-fun-the-party-rooms-Walkthrough",
     "es": "/es/levels/level-fun-the-party-rooms-Walkthrough"
   },
+  "/fr/levels/escape-the-backrooms-afterparty-guide": {
+    "en": "/levels/escape-the-backrooms-afterparty-guide",
+    "de": "/de/levels/escape-the-backrooms-afterparty-guide",
+    "fr": "/fr/levels/escape-the-backrooms-afterparty-guide",
+    "es": "/es/levels/escape-the-backrooms-afterparty-guide"
+  },
   "/fr/levels/level-37-the-poolrooms-Walkthrough": {
     "en": "/levels/level-37-the-poolrooms-Walkthrough",
     "de": "/de/levels/level-37-the-poolrooms-Walkthrough",
@@ -589,6 +631,18 @@ export const localizedRouteMap = {
     "de": "/de/levels/escape-the-backrooms-level-fun-plus-guide",
     "fr": "/fr/levels/escape-the-backrooms-level-fun-plus-guide",
     "es": "/es/levels/escape-the-backrooms-level-fun-plus-guide"
+  },
+  "/fr/levels/escape-the-backrooms-level-298-guide": {
+    "en": "/levels/escape-the-backrooms-level-298-guide",
+    "de": "/de/levels/escape-the-backrooms-level-298-guide",
+    "fr": "/fr/levels/escape-the-backrooms-level-298-guide",
+    "es": "/es/levels/escape-the-backrooms-level-298-guide"
+  },
+  "/fr/levels/escape-the-backrooms-level-b25-guide": {
+    "en": "/levels/escape-the-backrooms-level-b25-guide",
+    "de": "/de/levels/escape-the-backrooms-level-b25-guide",
+    "fr": "/fr/levels/escape-the-backrooms-level-b25-guide",
+    "es": "/es/levels/escape-the-backrooms-level-b25-guide"
   },
   "/fr/levels/escape-the-backrooms-level-52-guide": {
     "en": "/levels/escape-the-backrooms-level-52-guide",
@@ -710,6 +764,12 @@ export const localizedRouteMap = {
     "fr": "/fr/levels/level-fun-the-party-rooms-Walkthrough",
     "es": "/es/levels/level-fun-the-party-rooms-Walkthrough"
   },
+  "/es/levels/escape-the-backrooms-afterparty-guide": {
+    "en": "/levels/escape-the-backrooms-afterparty-guide",
+    "de": "/de/levels/escape-the-backrooms-afterparty-guide",
+    "fr": "/fr/levels/escape-the-backrooms-afterparty-guide",
+    "es": "/es/levels/escape-the-backrooms-afterparty-guide"
+  },
   "/es/levels/level-37-the-poolrooms-Walkthrough": {
     "en": "/levels/level-37-the-poolrooms-Walkthrough",
     "de": "/de/levels/level-37-the-poolrooms-Walkthrough",
@@ -805,6 +865,18 @@ export const localizedRouteMap = {
     "de": "/de/levels/escape-the-backrooms-level-fun-plus-guide",
     "fr": "/fr/levels/escape-the-backrooms-level-fun-plus-guide",
     "es": "/es/levels/escape-the-backrooms-level-fun-plus-guide"
+  },
+  "/es/levels/escape-the-backrooms-level-298-guide": {
+    "en": "/levels/escape-the-backrooms-level-298-guide",
+    "de": "/de/levels/escape-the-backrooms-level-298-guide",
+    "fr": "/fr/levels/escape-the-backrooms-level-298-guide",
+    "es": "/es/levels/escape-the-backrooms-level-298-guide"
+  },
+  "/es/levels/escape-the-backrooms-level-b25-guide": {
+    "en": "/levels/escape-the-backrooms-level-b25-guide",
+    "de": "/de/levels/escape-the-backrooms-level-b25-guide",
+    "fr": "/fr/levels/escape-the-backrooms-level-b25-guide",
+    "es": "/es/levels/escape-the-backrooms-level-b25-guide"
   },
   "/es/levels/escape-the-backrooms-level-52-guide": {
     "en": "/levels/escape-the-backrooms-level-52-guide",
@@ -1219,6 +1291,18 @@ export const localizedRouteMap = {
     "de": "/de/entities/partypooper",
     "fr": "/fr/entities/partypooper",
     "es": "/es/entities/partypooper"
+  },
+  "/entities/snow-angel": {
+    "en": "/entities/snow-angel",
+    "de": "/de/entities/snow-angel",
+    "fr": "/fr/entities/snow-angel",
+    "es": "/es/entities/snow-angel"
+  },
+  "/entities/strangler": {
+    "en": "/entities/strangler",
+    "de": "/de/entities/strangler",
+    "fr": "/fr/entities/strangler",
+    "es": "/es/entities/strangler"
   },
   "/backrooms-games/inside-the-backrooms": {
     "en": "/backrooms-games/inside-the-backrooms",

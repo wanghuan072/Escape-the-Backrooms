@@ -28,6 +28,56 @@ export interface EntityRecord {
 }
 
 const records: Record<string, EntityRecord> = {
+  "strangler": {
+    "aliases": [],
+    "threatScore": 4,
+    "type": [
+      "chaser"
+    ],
+    "appearance": "A tall, dark figure with a bright head and long arms between the displays.",
+    "behaviorSummary": "The Strangler crosses the showroom aisles.",
+    "behaviorMechanics": "Leave the signal for a moment. Turn behind a solid corner, wait for the aisle to clear and approach the last reading from the other side.",
+    "counterStrategy": "Break sight behind a solid wall before you read the detector.",
+    "multiplayerDiff": "One player listens for movement while the other compares totem pitches. Stop calling directions during playback.",
+    "appearances": [{"levelSlug":"escape-the-backrooms-level-b25-guide","role":"The Strangler crosses the showroom aisles.","avoidance":"Break sight behind a solid wall before you read the detector.","verifiedFor":"Afterparty update"}],
+    "relatedEntities": [
+      "skin-stealer"
+    ],
+    "modules": [
+      "behaviorMechanics",
+      "counterStrategy",
+      "multiplayerDiff",
+      "relatedEntities",
+      "faq"
+    ],
+    "uniqueModuleTitle": "The totem before the wall",
+    "uniqueModuleSummary": "The first carving is on the approach to the false wall. It’s tempting to run through empty-handed. If you’ve already crossed, mark the melody computer as your return point before going back for the missing carving."
+  },
+  "snow-angel": {
+    "aliases": [],
+    "threatScore": 4,
+    "type": [
+      "chaser"
+    ],
+    "appearance": "An outline in the snow that becomes visible on a snowball hit.",
+    "behaviorSummary": "Fresh tracks betray the invisible Snow Angel.",
+    "behaviorMechanics": "A hit outlines the Snow Angel and it can reappear nearby. Listen again before stepping onto the porch.",
+    "counterStrategy": "Throw just ahead of the newest print and recheck the doorway.",
+    "multiplayerDiff": "Let one player watch the tracks while the other aims at the dark tree. Call the side of the platform, not “behind you”.",
+    "appearances": [{"levelSlug":"escape-the-backrooms-level-298-guide","role":"Fresh tracks betray the invisible Snow Angel.","avoidance":"Throw just ahead of the newest print and recheck the doorway.","verifiedFor":"Afterparty update"}],
+    "relatedEntities": [
+      "scratcher"
+    ],
+    "modules": [
+      "behaviorMechanics",
+      "counterStrategy",
+      "multiplayerDiff",
+      "relatedEntities",
+      "faq"
+    ],
+    "uniqueModuleTitle": "Fresh prints near the gas station",
+    "uniqueModuleSummary": "At the bus shelter, look along the bench before you step inside. Facing the poster puts the road behind you. If prints are coming in from the pumps, step sideways into open snow and throw along the line they’re following."
+  },
   wanderer: {
     aliases: ['Player character', 'Human'],
     threatScore: 1,
@@ -197,6 +247,7 @@ const records: Record<string, EntityRecord> = {
     counterStrategy: 'In patrol rooms, crouch, keep table access, and use balloons only as deliberate distractions. In Level !, sprint the known obstacle line. In Level 52, copy the Partypooper’s crouch timing instead of passing it.',
     multiplayerDiff: 'Cross a patrol sightline one at a time and call the nearest table. During a chase, follow one lane rather than overtaking through furniture. In Level 52, the entire group should mirror the escort’s crouch cue.',
     appearances: [
+      {"levelSlug":"escape-the-backrooms-afterparty-guide","role":"The dancers search when the music stops.","avoidance":"Leave the body and hide until they start dancing again.","verifiedFor":"Afterparty update"},
       { levelSlug: 'level-fun-the-party-rooms-Walkthrough', role: 'Partygoers guard the Party Rooms; getting too close or entering their view starts a chase, while tables and balloons provide the designed reset and distraction.', avoidance: 'Crouch, keep a table within reach, break sight before hiding, and use a balloon only to clear the next lane.', verifiedFor: 'Current game behavior and route guide' },
       { levelSlug: 'level-run-for-your-life-walkthrough', role: 'A pack of Partygoers runs in front of a Giant Smiler through the hospital chase.', avoidance: 'Sprint the marked route, clear obstacles cleanly, and do not turn around or attempt to hide in the chase lane.', verifiedFor: 'Current game behavior and route guide' },
       { levelSlug: 'escape-the-backrooms-level-fun-plus-guide', role: 'Three Partygoers roam the Party and Arcade sections; the Funhouse adds pressure when the Party Host spots the group or the timer advances.', avoidance: 'Use tables as the reset, avoid close-range checks in the dark arcade, and leave an objective immediately when the patrol enters the room.', verifiedFor: 'Current game behavior and site video route' },
@@ -426,6 +477,7 @@ const records: Record<string, EntityRecord> = {
     counterStrategy: 'Stay behind the Partypooper, copy its crouch and walking pace, and use the point where it fully stands again—not just the instant it moves—as the cue to resume. If the escort breaks, regroup at the last clear landmark rather than sending players down separate halls looking for it.',
     multiplayerDiff: 'The slowest teammate sets the escort pace. Everyone calls “down” before crouching and waits for a full “up” from the guide before moving. Do not let one player run to the next corner; the whole group shares the alert result.',
     appearances: [
+      {"levelSlug":"escape-the-backrooms-afterparty-guide","role":"A living Partypooper waves after the four seats are full.","avoidance":"Follow through the wall to the pink slide.","verifiedFor":"Afterparty update"},
       { levelSlug: 'escape-the-backrooms-level-52-guide', role: 'The Partypooper guides the Level 52 School Halls route and signals Partygoer danger by crouching. The team must mirror its movement to retain the safe path.', avoidance: 'Stay behind it, crouch where it crouches, stand only after it has fully resumed, and regroup at the last named hall if someone loses the escort.' , verifiedFor: 'Current game behavior and route guide' },
     ],
     relatedEntities: ['partygoer'],
@@ -439,6 +491,11 @@ type AppearanceCopy = Pick<EntityLevelAppearance, 'role' | 'avoidance'>
 
 const localizedAppearanceCopy: Record<Exclude<Locale, 'en'>, Record<string, Record<string, AppearanceCopy>>> = {
   de: {
+    "strangler": {"escape-the-backrooms-level-b25-guide":{"role":"Der Strangler kreuzt die Wege zwischen den Möbeln.","avoidance":"Bieg hinter einer festen Wand ab, bevor du das Messgerät abliest."}},
+    "snow-angel": {"escape-the-backrooms-level-298-guide":{"role":"Frische Spuren im Schnee verraten den unsichtbaren Snow Angel.","avoidance":"Wirf einen Schneeball vor die jüngste Spur und prüf den Eingang erneut."}},
+    "skin-stealer": {"level-1-the-habitable-zone-Walkthrough":{"role":"Auf den oberen Etagen tauchen vermeintliche Mitspieler auf.","avoidance":"Prüft aus der Entfernung, wer gerade zurückkommt."},"level-5-terror-hotel-Walkthrough":{"role":"Der Skin-Stealer patrouilliert bei der Zettelsuche.","avoidance":"Prüf den Flur, bevor du ein Zimmer verlässt."},"level-8-cave-system-walkthrough":{"role":"In der Höhle trägt er eine Taschenlampe und ist schneller als du.","avoidance":"Geh bei fremdem Licht aus der Sichtlinie."},"escape-the-backrooms-level-55-1-guide":{"role":"Unten gehört der langsamere Skin-Stealer zu den Fotomotiven.","avoidance":"Fotografiere aus Abstand und geh in den nächsten Spind."}},
+    "bacteria": {"level-0-the-lobby-Walkthrough":{"role":"Klopfen im gelben Labyrinth kann dich von der Leiter weglocken.","avoidance":"Bieg mehrmals ab und warte, bis das Heulen abklingt."},"escape-the-backrooms-level-0-11-guide":{"role":"Bacteria streift zwischen Kettensäge und Rolltor umher.","avoidance":"Such vor dem ersten Hebel einen Lüftungsschacht als Rückzugsort."},"escape-the-backrooms-level-55-1-guide":{"role":"In der Zone 0.3 ist Bacteria ein Fotomotiv.","avoidance":"Wähle vor der Aufnahme einen Spind oder den Aufzug als Zuflucht."},"escape-the-backrooms-level-2-graffiti-guide":{"role":"Beim Tragen über die langen Wege fehlt Platz zum Ausweichen.","avoidance":"Hol vorher den Energiedrink und lass den Rückweg zum Platz frei."}},
+    "wanderer": {"level-0-the-lobby-Walkthrough":{"role":"Am Anfang tragen alle den gleichen Schutzanzug.","avoidance":"Vereinbart die Leiter als Treffpunkt, bevor ihr euch aufteilt."},"level-1-the-habitable-zone-Walkthrough":{"role":"Bei der Schlüsselsuche verliert man schnell den Anschluss.","avoidance":"Meldet, wer welchen Schlüssel trägt."}},
     smiler: {
       'level-1-the-habitable-zone-Walkthrough': { role: 'Wenn die Beleuchtung in der Garage ausfällt, erscheinen Smiler in der Dunkelheit und sind schneller als der Spieler.', avoidance: 'Brecht die Suche sofort ab und lauft in einen beleuchteten Seitengang.' },
       'level-2-pipe-dreams-Walkthrough': { role: 'Nach dem dunklen Dampfabschnitt beginnt eine feste Verfolgung mit unbegrenzter Ausdauer.', avoidance: 'Sprintet ohne zurückzuschauen und nehmt an der letzten Gabelung die linke, vergitterte Öffnung.' },
@@ -460,6 +517,7 @@ const localizedAppearanceCopy: Record<Exclude<Locale, 'en'>, Record<string, Reco
       'level-8-cave-system-walkthrough': { role: 'Weibliche Deathmoths ruhen an Wänden und Decken der engen Höhlen.', avoidance: 'Geht geduckt, leuchtet sie nicht direkt an und passiert Engstellen einzeln.' },
     },
     partygoer: {
+      "escape-the-backrooms-afterparty-guide": {"role":"Wenn die Musik verstummt, suchen die Tänzer nach dir.","avoidance":"Lass die Leiche liegen und such Deckung, bis sie wieder tanzen."},
       'level-fun-the-party-rooms-Walkthrough': { role: 'Partygoer bewachen die Räume; Tische beenden die Verfolgung und Ballons dienen als Ablenkung.', avoidance: 'Geht geduckt, brecht die Sichtlinie und nutzt einen Ballon nur für einen vorher gewählten Weg.' },
       'level-run-for-your-life-walkthrough': { role: 'Sechs Partygoer laufen vor einem Giant Smiler durch die Krankenhaus-Verfolgung.', avoidance: 'Sprintet die markierte Route, nehmt Hindernisse sauber und versucht nicht, euch zu verstecken.' },
       'escape-the-backrooms-level-fun-plus-guide': { role: 'Drei Partygoer patrouillieren Party- und Arcade-Bereiche; im Funhouse sorgt der Party Host für zusätzlichen Druck.', avoidance: 'Nutzt Tische, vermeidet Nähe in der dunklen Arcade und brecht eine Interaktion ab, sobald die Patrouille den Raum betritt.' },
@@ -499,10 +557,16 @@ const localizedAppearanceCopy: Record<Exclude<Locale, 'en'>, Record<string, Reco
       'level-10-the-fields-and-arcade-guide': { role: 'Der Stalker-Faceling auf der ersten Feldroute und der Farmer mit Kettensäge an den Windmühlen verlangen zwei verschiedene Reaktionen.', avoidance: 'Dreht euch regelmäßig zum Stalker um; beim Motorsägen-Geräusch geht ihr über Straße, Zaun oder Windmühle zurück, nicht tiefer ins Korn.' },
     },
     partypooper: {
+      "escape-the-backrooms-afterparty-guide": {"role":"Nach dem vierten Platz winkt ein lebender Partypooper.","avoidance":"Folge ihm durch die Wand zur rosa Rutsche."},
       'escape-the-backrooms-level-52-guide': { role: 'Der Partypooper führt durch die School Halls und gibt die sichere Haltung vor, während ein Partygoer den Weg überwacht.', avoidance: 'Bleibt hinter ihm, geht mit ihm in die Hocke und steht erst wieder auf, wenn er die Bewegung vollständig beendet hat.' },
     },
   },
   fr: {
+    "strangler": {"escape-the-backrooms-level-b25-guide":{"role":"Le Strangler coupe les allées du magasin.","avoidance":"Passez derrière un mur plein avant de consulter le détecteur."}},
+    "snow-angel": {"escape-the-backrooms-level-298-guide":{"role":"Des pas dans la neige trahissent le Snow Angel invisible.","avoidance":"Lancez une boule devant la dernière trace puis vérifiez à nouveau l’entrée."}},
+    "skin-stealer": {"level-1-the-habitable-zone-Walkthrough":{"role":"Aux étages, une silhouette peut imiter un allié.","avoidance":"Vérifiez à distance qui revient vers vous."},"level-5-terror-hotel-Walkthrough":{"role":"Le Skin-Stealer patrouille pendant la recherche des papiers.","avoidance":"Surveillez le couloir avant de quitter la chambre."},"level-8-cave-system-walkthrough":{"role":"Dans la grotte, il porte une lampe et court plus vite que vous.","avoidance":"Coupez le contact visuel dès qu’un faisceau inconnu approche."},"escape-the-backrooms-level-55-1-guide":{"role":"En bas, le Skin-Stealer plus lent fait partie des sujets à photographier.","avoidance":"Prenez la photo de loin puis entrez dans un casier."}},
+    "bacteria": {"level-0-the-lobby-Walkthrough":{"role":"Les coups dans le labyrinthe jaune peuvent vous éloigner de l’échelle.","avoidance":"Enchaînez les virages jusqu’à ce que le hurlement s’estompe."},"escape-the-backrooms-level-0-11-guide":{"role":"Bacteria rôde entre la tronçonneuse et le rideau métallique.","avoidance":"Repérez un conduit où vous cacher avant de toucher aux leviers."},"escape-the-backrooms-level-55-1-guide":{"role":"Dans la zone 0.3, il faut photographier Bacteria.","avoidance":"Repérez un casier ou l’ascenseur avant la prise de vue."},"escape-the-backrooms-level-2-graffiti-guide":{"role":"Le transport sur les longs trajets vous expose.","avoidance":"Prenez la boisson avant de partir et gardez un accès à la place."}},
+    "wanderer": {"level-0-the-lobby-Walkthrough":{"role":"Au départ, les combinaisons se ressemblent.","avoidance":"Donnez-vous rendez-vous à l’échelle avant de vous séparer."},"level-1-the-habitable-zone-Walkthrough":{"role":"On se perd facilement en cherchant les clés.","avoidance":"Annoncez qui transporte chaque clé."}},
     smiler: {
       'level-1-the-habitable-zone-Walkthrough': { role: 'Quand les lumières du garage s’éteignent, des Smilers apparaissent dans l’obscurité et dépassent le joueur.', avoidance: 'Abandonnez la fouille et rejoignez immédiatement un couloir latéral éclairé.' },
       'level-2-pipe-dreams-Walkthrough': { role: 'Une poursuite imposée commence après la zone sombre et donne une endurance illimitée.', avoidance: 'Sprintez sans vous retourner et prenez l’ouverture grillagée de gauche à la dernière bifurcation.' },
@@ -524,6 +588,7 @@ const localizedAppearanceCopy: Record<Exclude<Locale, 'en'>, Record<string, Reco
       'level-8-cave-system-walkthrough': { role: 'Les femelles reposent sur les murs et plafonds des grottes étroites.', avoidance: 'Accroupissez-vous, ne les éclairez pas directement et franchissez les passages un par un.' },
     },
     partygoer: {
+      "escape-the-backrooms-afterparty-guide": {"role":"Les danseurs se mettent à chercher quand la musique s’arrête.","avoidance":"Laissez le corps et cachez-vous jusqu’à la reprise de la danse."},
       'level-fun-the-party-rooms-Walkthrough': { role: 'Les Partygoers gardent les salles ; les tables servent de cachette et les ballons de diversion.', avoidance: 'Avancez accroupi, cassez la ligne de vue et n’utilisez un ballon que pour dégager un trajet choisi.' },
       'level-run-for-your-life-walkthrough': { role: 'Six Partygoers courent devant un Giant Smiler dans la poursuite de l’hôpital.', avoidance: 'Sprintez sur le trajet indiqué, franchissez proprement les obstacles et ne cherchez pas de cachette.' },
       'escape-the-backrooms-level-fun-plus-guide': { role: 'Trois Partygoers patrouillent les zones Party et Arcade ; le Party Host ajoute de la pression dans la Funhouse.', avoidance: 'Utilisez les tables, évitez la proximité dans l’arcade sombre et quittez l’objectif dès que la patrouille entre.' },
@@ -563,10 +628,16 @@ const localizedAppearanceCopy: Record<Exclude<Locale, 'en'>, Record<string, Reco
       'level-10-the-fields-and-arcade-guide': { role: 'Le Faceling Stalker du premier champ et le Farmer à la tronçonneuse près des moulins demandent deux réflexes différents.', avoidance: 'Retournez-vous régulièrement pour repousser le Stalker ; au bruit de tronçonneuse, rejoignez une route, une clôture ou un moulin connu au lieu de fuir dans les blés.' },
     },
     partypooper: {
+      "escape-the-backrooms-afterparty-guide": {"role":"Une fois les quatre chaises occupées, un Partypooper vivant vous fait signe.","avoidance":"Suivez-le à travers le mur jusqu’au toboggan rose."},
       'escape-the-backrooms-level-52-guide': { role: 'Le Partypooper guide le groupe dans les School Halls et donne le rythme sûr pendant qu’un Partygoer surveille le passage.', avoidance: 'Restez derrière lui, accroupissez-vous avec lui et ne vous relevez qu’une fois son mouvement entièrement terminé.' },
     },
   },
   es: {
+    "strangler": {"escape-the-backrooms-level-b25-guide":{"role":"El Strangler cruza los pasillos de la tienda.","avoidance":"Dobla una esquina tras una pared sólida antes de mirar el detector."}},
+    "snow-angel": {"escape-the-backrooms-level-298-guide":{"role":"Las huellas delatan al Snow Angel invisible.","avoidance":"Lanza una bola delante de la última pisada y vuelve a comprobar la entrada."}},
+    "skin-stealer": {"level-1-the-habitable-zone-Walkthrough":{"role":"En los pisos superiores una silueta puede imitar a un compañero.","avoidance":"Confirmad quién vuelve antes de acercaros."},"level-5-terror-hotel-Walkthrough":{"role":"El Skin-Stealer patrulla mientras buscas las notas.","avoidance":"Mira al pasillo antes de salir del cuarto."},"level-8-cave-system-walkthrough":{"role":"En la cueva lleva linterna y corre más que tú.","avoidance":"Si ves una luz desconocida, sal de su campo de visión."},"escape-the-backrooms-level-55-1-guide":{"role":"Abajo debes fotografiar al Skin-Stealer más lento.","avoidance":"Haz la foto desde lejos y entra en una taquilla."}},
+    "bacteria": {"level-0-the-lobby-Walkthrough":{"role":"Los golpes del laberinto amarillo pueden alejarte de la escalera.","avoidance":"Dobla varias esquinas hasta que se apague el aullido."},"escape-the-backrooms-level-0-11-guide":{"role":"Bacteria ronda entre la motosierra y la persiana.","avoidance":"Localiza un conducto donde esconderte antes de tocar las palancas."},"escape-the-backrooms-level-55-1-guide":{"role":"En la zona 0.3 toca fotografiar a Bacteria.","avoidance":"Localiza una taquilla o el ascensor antes de sacar la foto."},"escape-the-backrooms-level-2-graffiti-guide":{"role":"Al cargar a alguien quedas expuesto en los tramos largos.","avoidance":"Coge la bebida antes de salir y deja libre la vuelta a la plaza."}},
+    "wanderer": {"level-0-the-lobby-Walkthrough":{"role":"Al principio todos lleváis trajes parecidos.","avoidance":"Quedad en la escalera antes de separaros."},"level-1-the-habitable-zone-Walkthrough":{"role":"Es fácil perderse al buscar las llaves.","avoidance":"Decid quién lleva cada una."}},
     smiler: {
       'level-1-the-habitable-zone-Walkthrough': { role: 'Cuando se apagan las luces del garaje, aparecen Smilers en la oscuridad y corren más que el jugador.', avoidance: 'Dejad de buscar y entrad de inmediato en un pasillo lateral iluminado.' },
       'level-2-pipe-dreams-Walkthrough': { role: 'Tras la zona oscura empieza una persecución fija con resistencia infinita.', avoidance: 'Corred sin mirar atrás y tomad la abertura enrejada de la izquierda en la última bifurcación.' },
@@ -588,6 +659,7 @@ const localizedAppearanceCopy: Record<Exclude<Locale, 'en'>, Record<string, Reco
       'level-8-cave-system-walkthrough': { role: 'Las hembras descansan en las paredes y techos de las cuevas estrechas.', avoidance: 'Agachaos, no las iluminéis directamente y cruzad los pasos de uno en uno.' },
     },
     partygoer: {
+      "escape-the-backrooms-afterparty-guide": {"role":"Los bailarines buscan jugadores cuando para la música.","avoidance":"Deja el cuerpo y escóndete hasta que vuelvan a bailar."},
       'level-fun-the-party-rooms-Walkthrough': { role: 'Los Partygoers protegen las salas; las mesas sirven de escondite y los globos de distracción.', avoidance: 'Avanzad agachados, romped la línea de visión y usad un globo solo para despejar una ruta prevista.' },
       'level-run-for-your-life-walkthrough': { role: 'Seis Partygoers corren delante de un Giant Smiler en la persecución del hospital.', avoidance: 'Seguid la ruta al sprint, superad bien los obstáculos y no intentéis esconderos.' },
       'escape-the-backrooms-level-fun-plus-guide': { role: 'Tres Partygoers patrullan las zonas Party y Arcade; el Party Host añade presión en la Funhouse.', avoidance: 'Usad las mesas, evitad acercaros en la sala oscura y abandonad el objetivo si entra la patrulla.' },
@@ -627,6 +699,7 @@ const localizedAppearanceCopy: Record<Exclude<Locale, 'en'>, Record<string, Reco
       'level-10-the-fields-and-arcade-guide': { role: 'El Faceling Stalker del primer campo y el Farmer con motosierra cerca de los molinos exigen dos reflejos distintos.', avoidance: 'Daos la vuelta con regularidad para alejar al Stalker; al oír la motosierra, volved a una carretera, valla o molino conocido en vez de perderos en el trigo.' },
     },
     partypooper: {
+      "escape-the-backrooms-afterparty-guide": {"role":"Cuando ocupes las cuatro sillas, un Partypooper vivo te hará señas.","avoidance":"Síguelo a través de la pared hasta el tobogán rosa."},
       'escape-the-backrooms-level-52-guide': { role: 'Partypooper guía al grupo por los School Halls y marca el ritmo seguro mientras un Partygoer vigila el paso.', avoidance: 'Quedaos detrás, agachaos cuando él se agache y no os levantéis hasta que termine por completo el movimiento.' },
     },
   },

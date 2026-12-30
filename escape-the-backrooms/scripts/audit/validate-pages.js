@@ -361,6 +361,11 @@ async function auditPage(baseUrl, routePath, validPaths, redirectSources, linked
   }
 
   if (/\/(?:de\/|fr\/|es\/)?levels\/[^/]+$/.test(routePath)) {
+    if (/\/escape-the-backrooms-(afterparty|level-298|level-b25)-guide$/.test(routePath)) {
+      for (const marker of ['route-sheet', 'id="step-2"', '<figure', 'class="nav-links"']) {
+        if (!html.includes(marker)) addError(scope, 'Missing illustrated guide element ' + marker)
+      }
+    } else {
     if (!html.includes('id="level-video-player"')) addError(scope, 'level video player is missing')
     const chapterSection = html.match(/<section\b[^>]*class="video-chapters"[\s\S]*?<\/section>/i)?.[0] || ''
     const chapterCount = tags(chapterSection, 'button').length
@@ -380,6 +385,7 @@ async function auditPage(baseUrl, routePath, validPaths, redirectSources, linked
       addError(scope, `level content order is incorrect: ${contentOrder.map(([name]) => name).join(' -> ')}`)
     }
 
+    }
     const navigationPosition = html.indexOf('class="nav-links"')
     const footerAdPosition = html.indexOf('class="ad-placement level-footer-ad"')
     if (footerAdPosition < 0) addError(scope, 'level footer ad placeholder is missing')

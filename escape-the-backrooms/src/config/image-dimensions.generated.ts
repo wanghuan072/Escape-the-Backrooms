@@ -128,6 +128,14 @@ export const imageDimensions: Readonly<Record<string, Readonly<{ width: number; 
     "width": 173,
     "height": 177
   },
+  "/images/entities/snow-angel.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/entities/strangler.webp": {
+    "width": 1920,
+    "height": 1080
+  },
   "/images/entities/wanderer-current.webp": {
     "width": 348,
     "height": 716
@@ -147,6 +155,54 @@ export const imageDimensions: Readonly<Record<string, Readonly<{ width: number; 
   "/images/levels/321.png": {
     "width": 1247,
     "height": 656
+  },
+  "/images/levels/afterparty-arcade-room.webp": {
+    "width": 1280,
+    "height": 720
+  },
+  "/images/levels/afterparty-floor.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/afterparty-playground-balloons.webp": {
+    "width": 1280,
+    "height": 720
+  },
+  "/images/levels/afterparty-racer.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/afterparty-rail.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/afterparty-stall.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/b25-bin.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/b25-cabinet.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/b25-corridor.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/b25-display.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/b25-frequency.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/b25-table.webp": {
+    "width": 1920,
+    "height": 1080
   },
   "/images/levels/level-0-11-water-damage-cover.webp": {
     "width": 1600,
@@ -635,6 +691,42 @@ export const imageDimensions: Readonly<Record<string, Readonly<{ width: number; 
   "/images/levels/level-421-plastic-mariana-cover.webp": {
     "width": 1600,
     "height": 900
+  },
+  "/images/levels/level-b25-bird-entity.webp": {
+    "width": 1280,
+    "height": 720
+  },
+  "/images/levels/level-b25-relax-youre-here-forever.webp": {
+    "width": 1280,
+    "height": 720
+  },
+  "/images/levels/level-b25-tiki-totems.webp": {
+    "width": 1280,
+    "height": 720
+  },
+  "/images/levels/winter-bench.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/winter-lamp-reward.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/winter-playpark-christmas-tree.webp": {
+    "width": 1280,
+    "height": 720
+  },
+  "/images/levels/winter-playpark-fireplace-cabin.webp": {
+    "width": 1280,
+    "height": 720
+  },
+  "/images/levels/winter-table.webp": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/levels/winter-tree-reward.webp": {
+    "width": 1920,
+    "height": 1080
   },
   "/images/logo.webp": {
     "width": 695,

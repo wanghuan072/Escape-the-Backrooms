@@ -16,7 +16,7 @@ const levels = {
 
 const levelEightPrimarySlug = 'level-8-cave-system-walkthrough'
 const levelEightDuplicateSlug = 'level-8-cave-system-guide'
-const hiddenLevelIds = new Set(['29', '30', '31', '32', '33', '34', '35'])
+const hiddenLevelIds = new Set(['29', '30', '31', '32', '33', '34', '35', '38'])
 
 export type LevelCategoryKey = 'main' | 'hidden'
 

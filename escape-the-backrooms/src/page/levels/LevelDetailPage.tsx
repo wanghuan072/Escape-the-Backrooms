@@ -7,11 +7,11 @@ import { VideoChapters } from '@/components/content/VideoChapters'
 import { localizedPath, translate } from '@/lib/i18n/messages'
 import { siteConfig } from '@/config/site'
 import { JsonLd, pageJsonLd } from '@/seo/json-ld'
-import { extractRichHtmlHeadings, extractVideoHighlights, identifyFirstVideoIframe, optimizeRichHtml, splitRichHtmlAtFirstIframe, splitRichHtmlAtFirstParagraph } from '@/lib/html/media'
+import { extractVideoHighlights, identifyFirstVideoIframe, optimizeRichHtml, splitRichHtmlAtFirstIframe, splitRichHtmlAtFirstParagraph } from '@/lib/html/media'
 import { addContextualLinks } from '@/lib/html/contextual-links'
 import { getYouTubeVideo } from '@/lib/data/youtube'
 import { localizeVideoChapters } from '@/lib/data/video-chapter-copy'
-import { getLevelGuideCopy, getLocalizedMultiplayerNote } from '@/lib/data/level-guide-copy'
+import { getLevelGuideCopy, getRouteCheck, getLocalizedMultiplayerNote } from '@/lib/data/level-guide-copy'
 import { getEntitiesForLevel } from '@/lib/data/entity-relations'
 import type { LevelEntry } from '@/types/level'
 import type { Locale } from '@/types/locale'
@@ -22,10 +22,11 @@ export default function LevelDetailPage({ locale, level }: { locale: Locale; lev
   const guideCopy = getLevelGuideCopy(locale)
   const allLevels = getLevels(locale)
   const index = allLevels.findIndex((entry) => entry.id === level.id)
+  const illustrated = [38, 39, 40].includes(Number(level.id))
   const previous = index > 0 ? allLevels[index - 1] : undefined
   const next = index >= 0 && index < allLevels.length - 1 ? allLevels[index + 1] : undefined
   const relatedMaps = getMapsForLevel(locale, level.id)
-  const levelEntities = getEntitiesForLevel(locale, level.addressBar)
+  const levelEntities = getEntitiesForLevel(locale, getLevels('en').find(entry => entry.id === level.id)?.addressBar ?? level.addressBar)
   const mapLinkedHtml = addContextualLinks(level.detailsHtml, relatedMaps.flatMap((map) => {
     const relation = getMapLevelRelation(map.id)
     if (!relation) return []
@@ -41,23 +42,19 @@ export default function LevelDetailPage({ locale, level }: { locale: Locale; lev
   const { remainingHtml: afterIntroHtml } = splitRichHtmlAtFirstParagraph(highlights.remainingHtml)
   const { videoHtml, remainingHtml } = splitRichHtmlAtFirstIframe(afterIntroHtml)
   const chapters = video ? localizeVideoChapters(locale, video.id, video.chapters ?? []) : []
-  const extractedRouteTopics = extractRichHtmlHeadings(remainingHtml).slice(0, 4)
-  const routeTopics = extractedRouteTopics.length
-    ? extractedRouteTopics
-    : chapters.slice(0, 4).map((chapter) => chapter.label)
   const contentUpdatedAt = level.contentUpdatedAt ?? video?.updatedAt
   return (
     <>
     <JsonLd data={pageJsonLd(level.seo.title || level.title, level.seo.description || level.description, `${siteConfig.url}${localizedPath(`/levels/${level.addressBar}`, locale)}`, 'Article', { authorName: 'Frontline Pathfinder', authorUrl: siteConfig.social.youtube, dateModified: contentUpdatedAt })} />
     <div className="level-detail-view">
-      <section className="page-hero level-hero"><div className="container"><div className="header-content"><div className="title-section"><div className="level-eyebrow-row"><span className="level-eyebrow">{translate(locale, `levelsPage.categories.${getLevelCategoryKey(level)}`)}</span>{level.isLatest && <span className="latest-level-inline">{translate(locale, 'levelsPage.latestBadge')}</span>}</div><h1 className="page-title">{level.pageTitle}</h1>{video && <LevelVideoMeta locale={locale} video={video} contentUpdatedAt={contentUpdatedAt} />}<p className="level-hero-summary">{level.description}</p>{highlights.items.length > 0 && <div className="level-video-highlights"><div className="video-highlights-title">{guideCopy.highlights}</div><div className="video-highlights-grid">{highlights.items.map((item, index) => <div className="video-highlight" key={index} dangerouslySetInnerHTML={{ __html: item }} />)}</div></div>}</div><div className="level-hero-visual">{level.imageUrl ? <IntrinsicImage src={level.imageUrl} alt={level.imageAlt || level.title} priority sizes="(max-width: 768px) 100vw, 42vw" /> : <span>{level.title}</span>}</div></div></div></section>
+      <section className="page-hero level-hero"><div className="container"><div className="header-content"><div className="title-section"><div className="level-eyebrow-row"><span className="level-eyebrow">{translate(locale, `levelsPage.categories.${getLevelCategoryKey(level)}`)}</span>{level.isLatest && <span className="latest-level-inline">{translate(locale, 'levelsPage.latestBadge')}</span>}</div><h1 className="page-title">{level.pageTitle}</h1>{illustrated && <div className="route-byline">Frontline Pathfinder · {new Intl.DateTimeFormat(locale, { month: "long", year: "numeric" }).format(new Date(contentUpdatedAt!))}</div>}{video && <LevelVideoMeta locale={locale} video={video} contentUpdatedAt={contentUpdatedAt} />}<p className="level-hero-summary">{level.description}</p>{highlights.items.length > 0 && <div className="level-video-highlights"><div className="video-highlights-title">{guideCopy.highlights}</div><div className="video-highlights-grid">{highlights.items.map((item, index) => <div className="video-highlight" key={index} dangerouslySetInnerHTML={{ __html: item }} />)}</div></div>}</div><div className="level-hero-visual">{level.imageUrl ? <IntrinsicImage src={level.imageUrl} alt={level.imageAlt || level.title} priority sizes="(max-width: 768px) 100vw, 42vw" /> : <span>{level.title}</span>}</div></div></div></section>
       <section className="detail-content"><div className="container"><div className="content-layout">
         <main className="main-content">
           <div className="content-body level-overview v-html-style" dangerouslySetInnerHTML={{ __html: optimizeRichHtml(remainingHtml) }} />
           {videoHtml && <AdPlacement className="level-inline-ad level-video-ad" horizontal label={translate(locale, 'levelDetailPage.advertisement')} />}
           {videoHtml && <div id="video-guide" className="content-body level-video-guide v-html-style" dangerouslySetInnerHTML={{ __html: optimizeRichHtml(identifyFirstVideoIframe(videoHtml, `${level.title} — ${guideCopy.embeddedVideo}`)) }} />}
           {chapters.length ? <VideoChapters chapters={chapters} title={guideCopy.videoChapters} /> : null}
-          <LevelResearchNotes locale={locale} levelId={level.id} topics={routeTopics} />
+          {!illustrated && <LevelResearchNotes locale={locale} levelId={level.id} />}
           {levelEntities.length > 0 && <LevelEntities locale={locale} entries={levelEntities} />}
           <RelatedContentLinks
             title={translate(locale, 'levelDetailPage.relatedMaps.title')}
@@ -88,6 +85,10 @@ export default function LevelDetailPage({ locale, level }: { locale: Locale; lev
 }
 
 function addLevelEntityContext(locale: Locale, levelId: string | number, html: string) {
+  if (Number(levelId) === 10) {
+    const branch = { en: 'Take the purple balloon door for', de: 'Die lila Tür mit Ballons führt zur', fr: 'La porte violette aux ballons mène à', es: 'La puerta morada con globos lleva a' }[locale]
+    return html + `<p>${branch} <a href="${localizedPath('/levels/escape-the-backrooms-afterparty-guide', locale)}">Afterparty</a> → <a href="${localizedPath('/levels/level-37-the-poolrooms-Walkthrough', locale)}">Poolrooms</a>.</p>`
+  }
   const bacteriaHref = localizedPath('/entities/bacteria', locale)
   const lobbyHref = localizedPath('/levels/level-0-the-lobby-Walkthrough', locale)
   const replacements: Record<Locale, readonly [string, string]> = {
@@ -143,17 +144,14 @@ function LevelEntities({ locale, entries }: { locale: Locale; entries: ReturnTyp
   </section>
 }
 
-function LevelResearchNotes({ locale, levelId, topics }: { locale: Locale; levelId: string | number; topics: readonly string[] }) {
-  if (!topics.length) return null
-  const guideCopy = getLevelGuideCopy(locale)
+function LevelResearchNotes({ locale, levelId }: { locale: Locale; levelId: string | number }) {
+  const check = getRouteCheck(locale, levelId)
+  if (!check) return null
   const coOpNote = getLocalizedMultiplayerNote(locale, levelId)
   return <section className="level-research-notes" aria-labelledby="field-notes-title">
     <div className="level-research-kicker">{translate(locale, 'levelDetailPage.research.kicker')}</div>
     <div id="field-notes-title" className="level-research-title">{translate(locale, 'levelDetailPage.research.title')}</div>
-    <p>{guideCopy.researchIntro}</p>
-    <div className="level-research-grid">
-      {topics.map((topic, index) => <article key={topic} className="level-research-card"><span>{translate(locale, 'levelDetailPage.research.check')} {String(index + 1).padStart(2, '0')}</span><div className="level-research-card-title">{topic}</div><p>{guideCopy.checks[index] ?? guideCopy.checks[guideCopy.checks.length - 1]}</p></article>)}
-    </div>
+    <p>{check}</p>
     <div className="level-research-coop"><span>{translate(locale, 'levelDetailPage.research.multiplayer')}</span><p>{coOpNote}</p></div>
   </section>
 }

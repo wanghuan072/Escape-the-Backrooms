@@ -11,7 +11,7 @@ export default [
         tags: ['Navigation', 'Spawn-Punkte', 'Schlüssel'],
         isHome: true,
         seo: {
-            title: 'Level 0 Karten-Walkthrough: Spawn-Punkte, Leiter & Ausgänge - Escape the Backrooms',
+            title: 'Escape the Backrooms · Level 0 Karte – Leiter und Ausgänge',
             description: 'Vollständiger Karten-Guide für Level 0. Finde alle Spawn-Punkte, die Leiter für den Schlüssel, öffne die Tür und navigiere zu den Ausgängen nach Level 1, Level 0.11 und dem Hub.',
             keywords: 'Level 0, Karte, Spawn-Punkte, Leiter, Schlüssel, Tür, Pitfalls, Lüftungsschacht, Ausgang, Level 1, Level 0.11, The Hub, Bacteria, Walkthrough',
         },
@@ -112,7 +112,7 @@ export default [
         tags: ['Schlüssel', 'Kleiderschränke', 'Sektion II'],
         isHome: true,
         seo: {
-            title: 'Level 1 Etage 1 Karte Walkthrough: Auto-Raum & Farbcode-Aufzug - Escape the Backrooms',
+            title: 'Escape the Backrooms · Level 1 Etage 1 Karte – Autofarben',
             description: 'Vollständiger Guide für Level 1 Etage 1 (Habitable Zone). Finde den Auto-Raum, gib den Farbcode im Aufzug ein und navigiere durch die Etagen.',
             keywords: 'Level 1, Etage 1, Habitable Zone, Karte, Auto-Raum, Farbcode, Aufzug, farbige Autos, Eingang, Walkthrough',
         },
@@ -172,7 +172,7 @@ export default [
         tags: ['Schlüssel', 'Schlüssellöcher'],
         isHome: true,
         seo: {
-            title: 'Level 1 Etage 3 Karte Walkthrough: Aufzug-Ausgänge & Navigation - Escape the Backrooms',
+            title: 'Escape the Backrooms · Level 1 Etage 3 Karte – Aufzüge',
             description: 'Kompletter Guide für Level 1 Etage 3. Navigiere durch die Aufzug-Ausgänge der verschiedenen Etagen und finde den Startpunkt.',
             keywords: 'Level 1, Etage 3, Habitable Zone, Karte, Aufzug Ausgänge, Rampe, Dunkelheit Eingang, Spawn, Walkthrough',
         },
@@ -239,7 +239,7 @@ export default [
           tags: ['Navigation', 'Pipe Dreams'],
           isHome: false,
           seo: {
-            title: 'Level 2 Pipe Dreams Karten-Walkthrough: Level 3 & Level Fun Eingänge - Escape the Backrooms',
+            title: 'Escape the Backrooms · Level 2 Karte – Abzweigungen',
             description: 'Vollständiger Guide für Level 2 Pipe Dreams. Navigiere durch den Wartungstunnel, finde den Eingang zu Level 3 (Electrical Station) und Level Fun.',
             keywords: 'Level 2, Pipe Dreams, Karte, Level 3 Eingang, Electrical Station, Level Fun Eingang, Wartungstunnel, Dampfgefahr, Navigation, Walkthrough',
           },
@@ -290,7 +290,7 @@ export default [
           tags: ['The Poolrooms', 'Dunkel geflieste Räume', 'Hydrolitis-Plage'],
           isHome: false,
           seo: {
-            title: 'Level 37 The Poolrooms Karten-Walkthrough: Dunkle Räume & Spawn-Punkte - Escape the Backrooms',
+            title: 'Escape the Backrooms · Level 37 Karte – Dunkle Fliesen',
             description: 'Vollständiger Guide für Level 37 The Poolrooms. Navigiere sicher, meide die Hydrolitis-Plage in dunklen Räumen und finde den Ausgang zu Level !.',
             keywords: 'Level 37, The Poolrooms, Karte, dunkle Räume, Hydrolitis Plage, Spawn-Punkte, Level !, The Hub Tür, Heißwasser-Zone, Sanity Regeneration, Walkthrough',
           },
@@ -389,7 +389,7 @@ export default [
             tags: ['Electrical Station', 'Breaker', 'Hounds', 'Zonen'],
             isHome: false,
             seo: {
-              title: 'Level 3 Electrical Station Karten-Walkthrough: Breaker, Zonen & Hounds - Escape the Backrooms',
+              title: 'Escape the Backrooms · Level 3 Karte – Schalter und Hounds',
               description: 'Vollständiger Guide für Level 3 Electrical Station. Navigiere durch East Substation, West Substation und Generator-Zonen. Aktiviere alle Breaker, meide Hounds und löse Sicherungskasten-Rätsel.',
               keywords: 'Level 3, Electrical Station, Karte, Breaker, East Substation, West Substation, Generator, Hound, Sicherungskasten, Triway, Farbige Kabel, elektrische Pfütze, Walkthrough',
             },
@@ -490,7 +490,7 @@ export default [
           tags: ['Abandoned Office', 'Verkaufsautomaten', 'CCTV', 'Fenster'],
           isHome: false,
           seo: {
-            title: 'Level 4 Abandoned Office Karten-Walkthrough: Automaten- & CCTV-Rätsel - Escape the Backrooms',
+            title: 'Escape the Backrooms · Level 4 Karte – Automaten und Kameras',
             description: 'Vollständiger Guide für Level 4 Abandoned Office. Löse das Zählrätsel der Automaten, schleiche an Kameras vorbei und erreiche Level 5.',
             keywords: 'Level 4, Abandoned Office, Karte, Verkaufsautomat, CCTV, Überwachungskamera, Windows Entität, Zählrätsel, Brecheisen, Walkthrough',
           },
@@ -597,7 +597,7 @@ export default [
           tags: ['The Suburbs', 'Sichere Häuser', 'Wretch'],
           isHome: false,
           seo: {
-            title: 'Level 9 The Suburbs Karten-Walkthrough: Sichere Häuser & Computer - Escape the Backrooms',
+            title: 'Escape the Backrooms · Level 9 Karte – Häuser und Terminals',
             description: 'Vollständiger Guide für Level 9. Navigiere zwischen sicheren und unsicheren Häusern, aktiviere Computer und finde die Admin-Karte im verlassenen Außenposten.',
             keywords: 'Level 9, The Suburbs, Karte, Sichere Häuser, Computer, Wretch, Admin Karte, Außenposten, Level 10, Walkthrough',
           },
@@ -704,6 +704,6 @@ export default [
               <p><strong>Schwierigkeit:</strong> Mittel bis Schwer (erfordert Stealth und Planung).</p>
             `,
         },
-    { id: 9, title: 'Level 5 Terror Hotel Karten', addressBar: 'level-5-terror-hotel-map', description: 'Karten für alle drei Bereiche von Level 5 Terror Hotel: Main Hall, Hotel und Boiler Room.', imageUrl: '/images/maps/Level_Main_Hall_Map.webp', imageAlt: 'Level-5-Main-Hall-Karte.', mapImageUrl: '/images/maps/Level_Main_Hall_Map.webp', galleryImages: [{ src: '/images/maps/Level_5_Hotel_Map.webp', alt: 'Level-5-Hotel-Karte.', title: 'Das Hotel' }, { src: '/images/maps/Level_5_Boiler_Room_Map.webp', alt: 'Level-5-Boiler-Room-Karte.', title: 'Der Boiler Room' }], category: 'Hauptstory', tags: ['Level 5', 'Main Hall', 'Hotel', 'Boiler Room'], isHome: false, seo: { title: 'Level 5 Terror Hotel Karten: Main Hall, Hotel & Boiler Room - Escape the Backrooms', description: 'Referenzkarten für die drei Bereiche des Level 5 Terror Hotel.', keywords: 'Level 5 Karte, Terror Hotel, Main Hall, Hotel, Boiler Room' }, mapPoints: [{ id: 1, title: 'Main Hall', content: 'Gemälderätsel, Mottengelee und Speiseaufzug für Schlüssel.' }, { id: 2, title: 'Hotel', content: 'Briefkastenpapiere und Raum 235 führen zum Boiler Room.' }, { id: 3, title: 'Boiler Room', content: 'Thermometer und Bug-Spray-Rohre helfen auf dem Weg zum Ausgang.' }], detailsHtml: `<h2>Kartenüberblick</h2><p>Diese Seite bündelt die drei bereitgestellten Karten für Level 5 Terror Hotel. Die Originalbilder stammen aus dem Escape The Backrooms Wiki auf Fandom und werden mit Quellenangabe gezeigt.</p><h2>Main Hall</h2><p>Drücke die Gemälde vom jüngsten zum ältesten, sammle Mottengelee und nutze den Speiseaufzug für die Schlüssel.</p><h2>Hotel und Boiler Room</h2><p>Die Briefkastenpapiere öffnen Raum 235 zum Boiler Room. Nutze dort Thermometer und Bug-Spray-Rohre; die echte Ausgangstür hat ein Exit-Schild.</p>` },
+    { id: 9, title: 'Level 5 Terror Hotel Karten', addressBar: 'level-5-terror-hotel-map', description: 'Karten für alle drei Bereiche von Level 5 Terror Hotel: Main Hall, Hotel und Boiler Room.', imageUrl: '/images/maps/Level_Main_Hall_Map.webp', imageAlt: 'Level-5-Main-Hall-Karte.', mapImageUrl: '/images/maps/Level_Main_Hall_Map.webp', galleryImages: [{ src: '/images/maps/Level_5_Hotel_Map.webp', alt: 'Level-5-Hotel-Karte.', title: 'Das Hotel' }, { src: '/images/maps/Level_5_Boiler_Room_Map.webp', alt: 'Level-5-Boiler-Room-Karte.', title: 'Der Boiler Room' }], category: 'Hauptstory', tags: ['Level 5', 'Main Hall', 'Hotel', 'Boiler Room'], isHome: false, seo: { title: 'Escape the Backrooms · Level 5 – Hotel und Heizraum', description: 'Referenzkarten für die drei Bereiche des Level 5 Terror Hotel.', keywords: 'Level 5 Karte, Terror Hotel, Main Hall, Hotel, Boiler Room' }, mapPoints: [{ id: 1, title: 'Main Hall', content: 'Gemälderätsel, Mottengelee und Speiseaufzug für Schlüssel.' }, { id: 2, title: 'Hotel', content: 'Briefkastenpapiere und Raum 235 führen zum Boiler Room.' }, { id: 3, title: 'Boiler Room', content: 'Thermometer und Bug-Spray-Rohre helfen auf dem Weg zum Ausgang.' }], detailsHtml: `<h2>Kartenüberblick</h2><p>Diese Seite bündelt die drei bereitgestellten Karten für Level 5 Terror Hotel. Die Originalbilder stammen aus dem Escape The Backrooms Wiki auf Fandom und werden mit Quellenangabe gezeigt.</p><h2>Main Hall</h2><p>Drücke die Gemälde vom jüngsten zum ältesten, sammle Mottengelee und nutze den Speiseaufzug für die Schlüssel.</p><h2>Hotel und Boiler Room</h2><p>Die Briefkastenpapiere öffnen Raum 235 zum Boiler Room. Nutze dort Thermometer und Bug-Spray-Rohre; die echte Ausgangstür hat ein Exit-Schild.</p>` },
     { id: 10, title: 'The End Karten', addressBar: 'the-end-map', description: 'Übersichtskarte und durchschnittliche Kassetten-Spawn-Referenz für The End.', imageUrl: '/images/maps/The_End_Map.webp', imageAlt: 'The-End-Übersichtskarte.', mapImageUrl: '/images/maps/The_End_Map.webp', galleryImages: [{ src: '/images/maps/Averagetapespawn.webp', alt: 'The-End-Referenzkarte zu durchschnittlichen Kassetten-Spawns.', title: 'Durchschnittliche Kassetten-Spawns' }], category: 'Hauptstory', tags: ['The End', 'Kassetten', 'Computer', 'Feueralarm'], isHome: false, seo: { title: 'The End Karten: Übersicht & Kassetten-Spawn-Referenz - Escape the Backrooms', description: 'Finde Regale, Computer, Alarme, Tische und Kassetten-Referenzen.', keywords: 'The End Karte, Kassetten Spawns, Computer, Feueralarme' }, mapPoints: [{ id: 1, title: 'Computer', content: 'Kehre nach dem Sammeln der Kassetten hierher zurück.' }, { id: 2, title: 'Feueralarme', content: 'Zwei Alarme können den Scratcher ablenken.' }, { id: 3, title: 'Tische', content: 'Zwei Tische dienen als Verstecke.' }, { id: 4, title: 'Kassetten-Referenz', content: 'Zweites Bild: Beobachtungen aus sechs Spielen, keine Garantie.' }], detailsHtml: `<h2>Kartenüberblick</h2><p>Diese Seite bündelt die bereitgestellte Übersichtskarte und Kassetten-Spawn-Referenz für The End. Die Originalbilder stammen aus dem Escape The Backrooms Wiki auf Fandom und werden mit Quellenangabe gezeigt.</p><h2>Ziel</h2><p>Sammle Kassetten, kehre zum Computer zurück und benutze Tür, Leiter und Vent zu Level 94.</p><h2>Hinweis</h2><p>Das Übersichtsbild enthält einen Orb-Marker einer älteren Version. Die aktuelle Beschreibung nutzt den Tür-und-Leiter-Ausgang; Spawn-Farbpunkte sind nur Beobachtungen.</p>` }
 ]
